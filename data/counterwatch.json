@@ -1,0 +1,4996 @@
+{
+"counters": {
+"Ana": {
+"Winston": 5.7,
+"Mauga": 3.6,
+"Doomfist": 3.0,
+"D.Mon": 2.5,
+"Orisa": -0.5,
+"Hazard": -1.3,
+"Wrecking Ball": -1.7,
+"Zarya": -1.7,
+"Junker Queen": -2.0,
+"D.Va": -2.2,
+"Sigma": -2.6,
+"Ramattra": -6.1,
+"Reinhardt": -8.0,
+"Roadhog": -8.3,
+"Domina": -9.7,
+"Anran": 7.0,
+"Venture": 4.1,
+"Genji": 3.8,
+"Tracer": 2.8,
+"Vendetta": 2.6,
+"Echo": 2.3,
+"Shion": 1.5,
+"Freja": 0.5,
+"Sojourn": 0.4,
+"Emre": 0.3,
+"Mei": 0.3,
+"Soldier: 76": 0.1,
+"Hudson": -0.3,
+"Sierra": -0.7,
+"Reaper": -0.9,
+"Widowmaker": -1.0,
+"Hanzo": -1.6,
+"Ashe": -2.7,
+"Cassidy": -3.0,
+"Junkrat": -3.2,
+"Pharah": -3.8,
+"Bastion": -3.9,
+"Symmetra": -5.1,
+"Torbjörn": -6.9,
+"Lúcio": 4.7,
+"Wuyang": 4.4,
+"Mercy": 4.1,
+"Moira": 3.8,
+"Lifeweaver": 3.6,
+"Sombra": 3.2,
+"Juno": 2.7,
+"Doctrine": 1.8,
+"Jetpack Cat": 1.7,
+"Baptiste": 1.1,
+"Brigitte": 1.1,
+"Kiriko": 1.0,
+"Illari": -0.8,
+"Mizuki": -1.1,
+"Zenyatta": -3.0
+},
+"Anran": {
+"Wrecking Ball": 9.2,
+"Winston": 8.9,
+"D.Mon": 7.2,
+"Reinhardt": 6.5,
+"Hazard": 5.8,
+"Doomfist": 4.4,
+"Zarya": 2.6,
+"Roadhog": 2.1,
+"Domina": 1.7,
+"Ramattra": 0.9,
+"Junker Queen": 0.6,
+"Orisa": 0.2,
+"D.Va": -0.9,
+"Sigma": -1.9,
+"Mauga": -4.2,
+"Venture": 6.4,
+"Junkrat": 6.3,
+"Pharah": 5.3,
+"Mei": 3.5,
+"Torbjörn": 1.2,
+"Tracer": 0.6,
+"Reaper": 0.4,
+"Cassidy": -0.5,
+"Freja": -1.0,
+"Vendetta": -1.1,
+"Echo": -1.4,
+"Hudson": -2.2,
+"Sojourn": -2.3,
+"Emre": -3.2,
+"Symmetra": -3.2,
+"Bastion": -3.4,
+"Sierra": -3.4,
+"Hanzo": -3.6,
+"Widowmaker": -3.6,
+"Ashe": -4.1,
+"Soldier: 76": -4.3,
+"Shion": -5.1,
+"Genji": -7.7,
+"Moira": 8.2,
+"Brigitte": 4.1,
+"Jetpack Cat": 2.5,
+"Sombra": 1.5,
+"Lúcio": -0.2,
+"Mizuki": -1.1,
+"Zenyatta": -1.7,
+"Wuyang": -3.5,
+"Mercy": -3.7,
+"Baptiste": -5.3,
+"Juno": -5.7,
+"Kiriko": -5.8,
+"Lifeweaver": -6.1,
+"Illari": -6.9,
+"Ana": -7.0,
+"Doctrine": -7.3
+},
+"Ashe": {
+"Winston": 6.1,
+"Wrecking Ball": 6.1,
+"Doomfist": 5.7,
+"D.Mon": 3.0,
+"D.Va": 1.0,
+"Orisa": 0.5,
+"Sigma": 0.2,
+"Hazard": -0.3,
+"Zarya": -0.4,
+"Reinhardt": -0.5,
+"Mauga": -1.4,
+"Junker Queen": -1.6,
+"Roadhog": -2.2,
+"Domina": -2.7,
+"Ramattra": -6.5,
+"Widowmaker": 8.9,
+"Hanzo": 5.4,
+"Anran": 4.1,
+"Venture": 3.9,
+"Vendetta": 3.0,
+"Genji": 2.3,
+"Soldier: 76": 2.2,
+"Hudson": 1.0,
+"Tracer": 0.5,
+"Shion": 0.3,
+"Mei": 0.1,
+"Sojourn": -0.2,
+"Cassidy": -1.1,
+"Sierra": -1.3,
+"Emre": -1.5,
+"Reaper": -2.0,
+"Echo": -3.5,
+"Freja": -4.0,
+"Bastion": -4.4,
+"Torbjörn": -4.5,
+"Symmetra": -6.0,
+"Junkrat": -6.0,
+"Pharah": -10.9,
+"Lifeweaver": 6.0,
+"Doctrine": 4.9,
+"Kiriko": 4.1,
+"Sombra": 3.1,
+"Mercy": 2.8,
+"Ana": 2.7,
+"Baptiste": 1.0,
+"Moira": 0.7,
+"Wuyang": 0.1,
+"Zenyatta": -0.3,
+"Mizuki": -0.4,
+"Brigitte": -0.4,
+"Lúcio": -0.5,
+"Illari": -1.4,
+"Juno": -7.2,
+"Jetpack Cat": -10.4
+},
+"Baptiste": {
+"Junker Queen": 3.4,
+"Domina": 2.1,
+"Doomfist": 0.8,
+"D.Mon": -0.9,
+"Winston": -1.2,
+"Hazard": -1.4,
+"Orisa": -2.7,
+"Sigma": -2.7,
+"D.Va": -2.9,
+"Wrecking Ball": -4.3,
+"Ramattra": -5.4,
+"Reinhardt": -6.1,
+"Mauga": -7.4,
+"Zarya": -9.9,
+"Roadhog": -10.4,
+"Anran": 5.3,
+"Shion": 4.7,
+"Reaper": 4.4,
+"Genji": 4.2,
+"Vendetta": 4.1,
+"Venture": 3.5,
+"Tracer": 1.5,
+"Sojourn": 0.9,
+"Sierra": 0.2,
+"Hanzo": 0.0,
+"Widowmaker": 0.0,
+"Soldier: 76": -0.1,
+"Mei": -0.7,
+"Ashe": -1.0,
+"Pharah": -1.3,
+"Symmetra": -1.5,
+"Junkrat": -1.5,
+"Freja": -1.6,
+"Hudson": -2.2,
+"Cassidy": -3.0,
+"Emre": -3.0,
+"Echo": -4.2,
+"Torbjörn": -5.2,
+"Bastion": -5.4,
+"Lúcio": 8.4,
+"Kiriko": 8.2,
+"Mercy": 6.0,
+"Lifeweaver": 4.5,
+"Juno": 4.4,
+"Illari": 4.1,
+"Sombra": 3.4,
+"Brigitte": 3.3,
+"Moira": 3.3,
+"Mizuki": 2.1,
+"Wuyang": -0.6,
+"Doctrine": -0.6,
+"Ana": -1.1,
+"Zenyatta": -1.8,
+"Jetpack Cat": -6.5
+},
+"Bastion": {
+"D.Va": 3.5,
+"Mauga": 2.5,
+"Junker Queen": 2.3,
+"Sigma": -0.6,
+"D.Mon": -0.7,
+"Doomfist": -1.9,
+"Zarya": -2.0,
+"Ramattra": -4.2,
+"Domina": -4.3,
+"Orisa": -4.5,
+"Hazard": -5.5,
+"Reinhardt": -6.7,
+"Wrecking Ball": -7.0,
+"Roadhog": -8.9,
+"Winston": -12.7,
+"Genji": 6.9,
+"Tracer": 6.2,
+"Ashe": 4.4,
+"Hanzo": 4.3,
+"Anran": 3.4,
+"Sierra": 3.4,
+"Widowmaker": 3.3,
+"Sojourn": 2.9,
+"Soldier: 76": 2.7,
+"Reaper": 2.2,
+"Shion": 1.7,
+"Hudson": 1.4,
+"Freja": 1.0,
+"Echo": 0.5,
+"Symmetra": 0.5,
+"Mei": 0.3,
+"Vendetta": -0.7,
+"Emre": -0.9,
+"Torbjörn": -1.8,
+"Venture": -1.9,
+"Cassidy": -1.9,
+"Junkrat": -3.1,
+"Pharah": -6.2,
+"Doctrine": 7.4,
+"Baptiste": 5.4,
+"Lifeweaver": 4.2,
+"Sombra": 4.0,
+"Illari": 3.9,
+"Ana": 3.9,
+"Kiriko": 2.1,
+"Lúcio": 1.8,
+"Wuyang": 1.7,
+"Mercy": 1.5,
+"Mizuki": 1.0,
+"Juno": -0.7,
+"Zenyatta": -1.0,
+"Jetpack Cat": -1.6,
+"Moira": -4.2,
+"Brigitte": -4.3
+},
+"Brigitte": {
+"Ramattra": 8.9,
+"Reinhardt": 5.4,
+"Winston": 5.1,
+"Doomfist": 0.1,
+"Junker Queen": 0.0,
+"Wrecking Ball": -0.9,
+"Hazard": -2.0,
+"Domina": -2.7,
+"D.Mon": -2.9,
+"Orisa": -4.3,
+"Sigma": -6.2,
+"Mauga": -6.4,
+"Roadhog": -8.4,
+"Zarya": -8.6,
+"D.Va": -15.0,
+"Pharah": 10.9,
+"Junkrat": 7.1,
+"Freja": 5.7,
+"Emre": 4.4,
+"Bastion": 4.3,
+"Torbjörn": 3.6,
+"Echo": 1.4,
+"Vendetta": 0.6,
+"Ashe": 0.4,
+"Hanzo": 0.4,
+"Sojourn": -0.1,
+"Venture": -0.3,
+"Mei": -0.5,
+"Tracer": -0.6,
+"Symmetra": -0.9,
+"Cassidy": -1.9,
+"Genji": -2.0,
+"Widowmaker": -2.8,
+"Shion": -2.8,
+"Sierra": -4.0,
+"Anran": -4.1,
+"Soldier: 76": -4.2,
+"Hudson": -4.5,
+"Reaper": -7.7,
+"Wuyang": 3.2,
+"Jetpack Cat": 2.1,
+"Juno": 1.4,
+"Mizuki": 1.1,
+"Mercy": 1.0,
+"Moira": 0.0,
+"Ana": -1.1,
+"Illari": -1.2,
+"Lúcio": -1.6,
+"Sombra": -1.7,
+"Zenyatta": -2.1,
+"Lifeweaver": -2.4,
+"Doctrine": -2.9,
+"Baptiste": -3.3,
+"Kiriko": -3.4
+},
+"Cassidy": {
+"Sigma": 3.8,
+"Zarya": 3.6,
+"Domina": 3.5,
+"Orisa": 3.1,
+"Junker Queen": 2.5,
+"Mauga": 2.3,
+"Hazard": 2.3,
+"Roadhog": 2.1,
+"D.Va": 1.8,
+"Doomfist": 1.7,
+"D.Mon": 1.5,
+"Winston": -0.9,
+"Ramattra": -1.0,
+"Reinhardt": -1.2,
+"Wrecking Ball": -3.1,
+"Widowmaker": 7.0,
+"Hanzo": 4.9,
+"Sojourn": 2.4,
+"Bastion": 1.9,
+"Soldier: 76": 1.8,
+"Genji": 1.5,
+"Ashe": 1.1,
+"Anran": 0.5,
+"Mei": 0.4,
+"Emre": 0.3,
+"Hudson": 0.2,
+"Shion": 0.0,
+"Torbjörn": -0.3,
+"Sierra": -0.5,
+"Junkrat": -1.0,
+"Vendetta": -1.9,
+"Symmetra": -2.1,
+"Echo": -2.8,
+"Freja": -3.4,
+"Venture": -3.6,
+"Reaper": -4.0,
+"Tracer": -8.7,
+"Pharah": -8.8,
+"Wuyang": 5.3,
+"Ana": 3.0,
+"Baptiste": 3.0,
+"Doctrine": 2.0,
+"Brigitte": 1.9,
+"Lifeweaver": 1.7,
+"Sombra": 1.7,
+"Zenyatta": 1.5,
+"Illari": 1.4,
+"Kiriko": 0.6,
+"Mercy": -0.5,
+"Mizuki": -0.8,
+"Lúcio": -0.9,
+"Juno": -4.5,
+"Moira": -4.8,
+"Jetpack Cat": -9.3
+},
+"D.Mon": {
+"Ramattra": 9.1,
+"Roadhog": 7.9,
+"Orisa": 5.3,
+"Doomfist": 4.5,
+"Junker Queen": 3.5,
+"Reinhardt": 3.3,
+"Hazard": 2.6,
+"Sigma": 2.4,
+"Mauga": 1.9,
+"Winston": 1.9,
+"Domina": -0.1,
+"Zarya": -1.0,
+"D.Va": -8.8,
+"Wrecking Ball": -9.5,
+"Pharah": 7.2,
+"Torbjörn": 5.6,
+"Reaper": 3.4,
+"Echo": 2.4,
+"Freja": 2.2,
+"Junkrat": 1.7,
+"Genji": 1.0,
+"Emre": 1.0,
+"Bastion": 0.7,
+"Mei": 0.5,
+"Symmetra": -0.5,
+"Vendetta": -1.2,
+"Sojourn": -1.4,
+"Cassidy": -1.5,
+"Hanzo": -1.9,
+"Tracer": -2.1,
+"Shion": -2.3,
+"Venture": -2.4,
+"Hudson": -2.8,
+"Ashe": -3.0,
+"Sierra": -3.5,
+"Soldier: 76": -5.7,
+"Widowmaker": -5.7,
+"Anran": -7.2,
+"Zenyatta": 6.5,
+"Moira": 2.9,
+"Juno": 2.9,
+"Brigitte": 2.9,
+"Mizuki": 2.2,
+"Wuyang": 0.9,
+"Baptiste": 0.9,
+"Kiriko": 0.3,
+"Jetpack Cat": -0.1,
+"Lúcio": -0.6,
+"Illari": -0.8,
+"Lifeweaver": -2.5,
+"Ana": -2.5,
+"Sombra": -3.0,
+"Mercy": -4.9,
+"Doctrine": -5.3
+},
+"Doctrine": {
+"Winston": 6.1,
+"Doomfist": 5.8,
+"D.Mon": 5.3,
+"Mauga": 2.8,
+"Wrecking Ball": 2.7,
+"D.Va": 2.5,
+"Hazard": -0.7,
+"Junker Queen": -2.0,
+"Orisa": -4.0,
+"Reinhardt": -4.8,
+"Domina": -5.5,
+"Sigma": -6.7,
+"Zarya": -7.7,
+"Ramattra": -9.9,
+"Roadhog": -11.9,
+"Hudson": 9.4,
+"Tracer": 8.5,
+"Anran": 7.3,
+"Genji": 6.5,
+"Vendetta": 6.4,
+"Venture": 4.3,
+"Echo": 2.9,
+"Reaper": 2.6,
+"Shion": 1.6,
+"Freja": -1.1,
+"Sierra": -1.1,
+"Soldier: 76": -1.3,
+"Sojourn": -1.9,
+"Cassidy": -2.0,
+"Widowmaker": -2.1,
+"Mei": -3.7,
+"Junkrat": -3.9,
+"Emre": -4.1,
+"Hanzo": -4.5,
+"Symmetra": -4.5,
+"Pharah": -4.8,
+"Ashe": -4.9,
+"Torbjörn": -5.9,
+"Bastion": -7.4,
+"Lúcio": 4.9,
+"Juno": 4.2,
+"Moira": 4.1,
+"Kiriko": 4.1,
+"Sombra": 3.9,
+"Brigitte": 2.9,
+"Mercy": 2.5,
+"Lifeweaver": 2.1,
+"Wuyang": 1.9,
+"Baptiste": 0.6,
+"Jetpack Cat": 0.3,
+"Mizuki": -1.1,
+"Illari": -1.3,
+"Ana": -1.8,
+"Zenyatta": -2.3
+},
+"Domina": {
+"Reinhardt": 6.1,
+"D.Va": 4.8,
+"Sigma": 3.3,
+"Ramattra": 3.2,
+"Roadhog": 1.4,
+"Orisa": 0.9,
+"Junker Queen": 0.4,
+"D.Mon": 0.1,
+"Mauga": -3.8,
+"Zarya": -3.8,
+"Hazard": -7.1,
+"Winston": -7.6,
+"Doomfist": -8.9,
+"Wrecking Ball": -10.1,
+"Symmetra": 11.2,
+"Sierra": 4.3,
+"Bastion": 4.3,
+"Reaper": 3.6,
+"Ashe": 2.7,
+"Torbjörn": 0.5,
+"Sojourn": 0.4,
+"Tracer": 0.0,
+"Soldier: 76": 0.0,
+"Mei": -0.4,
+"Vendetta": -0.6,
+"Shion": -0.7,
+"Emre": -0.9,
+"Freja": -1.3,
+"Anran": -1.7,
+"Hanzo": -2.0,
+"Venture": -2.9,
+"Echo": -3.0,
+"Pharah": -3.0,
+"Junkrat": -3.1,
+"Cassidy": -3.5,
+"Hudson": -4.1,
+"Widowmaker": -4.1,
+"Genji": -5.5,
+"Ana": 9.7,
+"Lifeweaver": 6.8,
+"Mizuki": 6.3,
+"Doctrine": 5.5,
+"Mercy": 5.1,
+"Zenyatta": 4.9,
+"Kiriko": 4.7,
+"Wuyang": 3.9,
+"Jetpack Cat": 3.1,
+"Brigitte": 2.7,
+"Juno": 2.5,
+"Illari": 0.0,
+"Sombra": -0.1,
+"Moira": -0.8,
+"Lúcio": -1.7,
+"Baptiste": -2.1
+},
+"Doomfist": {
+"Mauga": 19.7,
+"Roadhog": 10.1,
+"Orisa": 9.2,
+"Domina": 8.9,
+"Junker Queen": 8.1,
+"Zarya": 7.4,
+"Sigma": 7.3,
+"Reinhardt": 6.6,
+"Ramattra": 5.5,
+"Hazard": 1.4,
+"D.Va": 0.2,
+"Wrecking Ball": -1.4,
+"D.Mon": -4.5,
+"Winston": -8.4,
+"Pharah": 9.1,
+"Torbjörn": 6.0,
+"Echo": 4.7,
+"Bastion": 1.9,
+"Reaper": 1.2,
+"Symmetra": 1.2,
+"Freja": 0.8,
+"Emre": 0.0,
+"Junkrat": -0.1,
+"Mei": -0.6,
+"Sierra": -1.4,
+"Cassidy": -1.7,
+"Hudson": -1.8,
+"Sojourn": -2.5,
+"Shion": -2.8,
+"Anran": -4.4,
+"Tracer": -4.6,
+"Ashe": -5.7,
+"Soldier: 76": -5.8,
+"Hanzo": -6.1,
+"Genji": -6.2,
+"Vendetta": -6.5,
+"Venture": -7.9,
+"Widowmaker": -13.3,
+"Jetpack Cat": 4.0,
+"Zenyatta": 3.8,
+"Mizuki": 3.4,
+"Juno": 2.9,
+"Brigitte": -0.1,
+"Baptiste": -0.8,
+"Illari": -1.7,
+"Lúcio": -2.7,
+"Ana": -3.0,
+"Sombra": -3.0,
+"Wuyang": -3.9,
+"Kiriko": -5.3,
+"Mercy": -5.5,
+"Doctrine": -5.8,
+"Moira": -6.7,
+"Lifeweaver": -11.2
+},
+"D.Va": {
+"D.Mon": 8.8,
+"Reinhardt": 7.1,
+"Ramattra": 6.2,
+"Sigma": 4.9,
+"Junker Queen": 2.2,
+"Zarya": 1.6,
+"Mauga": 0.6,
+"Doomfist": -0.2,
+"Orisa": -1.1,
+"Roadhog": -2.2,
+"Winston": -3.1,
+"Hazard": -4.0,
+"Domina": -4.8,
+"Wrecking Ball": -7.0,
+"Mei": 5.9,
+"Vendetta": 4.7,
+"Symmetra": 3.9,
+"Hudson": 2.1,
+"Venture": 1.6,
+"Genji": 1.3,
+"Torbjörn": 1.3,
+"Shion": 1.2,
+"Anran": 0.9,
+"Reaper": 0.2,
+"Soldier: 76": -0.8,
+"Hanzo": -0.9,
+"Ashe": -1.0,
+"Cassidy": -1.8,
+"Sojourn": -2.0,
+"Emre": -2.5,
+"Tracer": -2.5,
+"Sierra": -2.9,
+"Junkrat": -3.3,
+"Bastion": -3.5,
+"Echo": -3.7,
+"Pharah": -4.6,
+"Widowmaker": -5.9,
+"Freja": -6.1,
+"Brigitte": 15.0,
+"Lúcio": 6.7,
+"Moira": 4.6,
+"Zenyatta": 4.0,
+"Mizuki": 3.7,
+"Kiriko": 3.1,
+"Baptiste": 2.9,
+"Ana": 2.2,
+"Illari": 0.5,
+"Wuyang": 0.1,
+"Doctrine": -2.5,
+"Sombra": -2.9,
+"Jetpack Cat": -3.6,
+"Juno": -4.7,
+"Mercy": -7.7,
+"Lifeweaver": -8.8
+},
+"Echo": {
+"D.Va": 3.7,
+"Domina": 3.0,
+"Zarya": 1.8,
+"Winston": -0.4,
+"Wrecking Ball": -0.5,
+"Hazard": -1.4,
+"Orisa": -2.1,
+"Junker Queen": -2.2,
+"D.Mon": -2.4,
+"Mauga": -2.5,
+"Ramattra": -4.6,
+"Doomfist": -4.7,
+"Sigma": -6.7,
+"Roadhog": -8.0,
+"Reinhardt": -9.7,
+"Hudson": 5.7,
+"Reaper": 5.5,
+"Tracer": 4.5,
+"Shion": 4.4,
+"Sojourn": 4.1,
+"Soldier: 76": 3.9,
+"Freja": 3.6,
+"Ashe": 3.5,
+"Emre": 3.1,
+"Sierra": 2.9,
+"Cassidy": 2.8,
+"Symmetra": 2.3,
+"Mei": 2.2,
+"Anran": 1.4,
+"Torbjörn": 1.1,
+"Hanzo": 0.4,
+"Bastion": -0.5,
+"Widowmaker": -1.8,
+"Genji": -2.3,
+"Venture": -2.9,
+"Vendetta": -3.9,
+"Junkrat": -4.5,
+"Pharah": -10.1,
+"Illari": 8.4,
+"Juno": 4.9,
+"Baptiste": 4.2,
+"Moira": 4.0,
+"Kiriko": 3.9,
+"Mercy": 2.3,
+"Wuyang": 2.2,
+"Sombra": 2.0,
+"Zenyatta": 0.7,
+"Lifeweaver": -0.3,
+"Lúcio": -0.7,
+"Mizuki": -0.7,
+"Brigitte": -1.4,
+"Ana": -2.3,
+"Doctrine": -2.9,
+"Jetpack Cat": -4.1
+},
+"Emre": {
+"Zarya": 3.8,
+"D.Va": 2.5,
+"Sigma": 1.8,
+"Junker Queen": 1.3,
+"Winston": 1.1,
+"Orisa": 1.0,
+"Domina": 0.9,
+"Hazard": 0.5,
+"Doomfist": 0.0,
+"Wrecking Ball": -0.5,
+"Roadhog": -0.7,
+"D.Mon": -1.0,
+"Ramattra": -1.6,
+"Mauga": -2.0,
+"Reinhardt": -3.1,
+"Widowmaker": 4.5,
+"Soldier: 76": 3.4,
+"Anran": 3.2,
+"Ashe": 1.5,
+"Hanzo": 1.2,
+"Bastion": 0.9,
+"Genji": 0.8,
+"Vendetta": 0.4,
+"Venture": -0.1,
+"Sierra": -0.1,
+"Mei": -0.2,
+"Shion": -0.3,
+"Cassidy": -0.3,
+"Sojourn": -0.3,
+"Reaper": -0.4,
+"Hudson": -0.9,
+"Tracer": -1.2,
+"Freja": -2.0,
+"Symmetra": -3.0,
+"Echo": -3.1,
+"Torbjörn": -3.4,
+"Junkrat": -4.6,
+"Pharah": -8.6,
+"Lifeweaver": 4.4,
+"Doctrine": 4.1,
+"Mercy": 4.0,
+"Baptiste": 3.0,
+"Illari": 1.5,
+"Sombra": 1.2,
+"Lúcio": 0.6,
+"Ana": -0.3,
+"Mizuki": -0.4,
+"Moira": -0.5,
+"Kiriko": -0.7,
+"Wuyang": -0.7,
+"Juno": -1.2,
+"Zenyatta": -3.9,
+"Jetpack Cat": -4.1,
+"Brigitte": -4.4
+},
+"Freja": {
+"D.Va": 6.1,
+"Sigma": 3.8,
+"Wrecking Ball": 3.8,
+"Zarya": 3.7,
+"Winston": 2.2,
+"Domina": 1.3,
+"Orisa": 1.2,
+"Roadhog": 0.4,
+"Hazard": 0.2,
+"Junker Queen": 0.0,
+"Doomfist": -0.8,
+"D.Mon": -2.2,
+"Ramattra": -2.6,
+"Mauga": -3.7,
+"Reinhardt": -6.0,
+"Soldier: 76": 4.2,
+"Ashe": 4.0,
+"Cassidy": 3.4,
+"Shion": 2.5,
+"Emre": 2.0,
+"Genji": 1.5,
+"Tracer": 1.4,
+"Reaper": 1.2,
+"Anran": 1.0,
+"Widowmaker": 0.4,
+"Hudson": 0.2,
+"Sierra": -0.5,
+"Venture": -1.0,
+"Bastion": -1.0,
+"Sojourn": -1.1,
+"Hanzo": -1.2,
+"Mei": -1.3,
+"Vendetta": -2.1,
+"Torbjörn": -2.1,
+"Symmetra": -2.7,
+"Echo": -3.6,
+"Junkrat": -3.8,
+"Pharah": -6.5,
+"Moira": 3.9,
+"Juno": 3.9,
+"Mercy": 3.2,
+"Illari": 3.1,
+"Lifeweaver": 3.1,
+"Baptiste": 1.6,
+"Doctrine": 1.1,
+"Kiriko": 1.1,
+"Sombra": 0.0,
+"Jetpack Cat": -0.4,
+"Ana": -0.5,
+"Mizuki": -0.9,
+"Lúcio": -1.0,
+"Wuyang": -1.5,
+"Zenyatta": -3.5,
+"Brigitte": -5.7
+},
+"Genji": {
+"Wrecking Ball": 14.3,
+"Winston": 12.5,
+"Hazard": 8.4,
+"Zarya": 8.0,
+"Doomfist": 6.2,
+"Domina": 5.5,
+"Sigma": 2.9,
+"Mauga": 2.2,
+"Junker Queen": 2.1,
+"Ramattra": 1.8,
+"Roadhog": 0.8,
+"Reinhardt": 0.2,
+"Orisa": -0.6,
+"D.Mon": -1.0,
+"D.Va": -1.3,
+"Anran": 7.7,
+"Symmetra": 3.3,
+"Vendetta": 3.2,
+"Mei": 2.5,
+"Echo": 2.3,
+"Junkrat": 1.1,
+"Venture": 1.1,
+"Emre": -0.8,
+"Shion": -1.1,
+"Torbjörn": -1.2,
+"Cassidy": -1.5,
+"Freja": -1.5,
+"Hudson": -1.7,
+"Tracer": -2.1,
+"Ashe": -2.3,
+"Pharah": -2.9,
+"Widowmaker": -3.2,
+"Sojourn": -3.5,
+"Soldier: 76": -4.6,
+"Reaper": -4.7,
+"Hanzo": -5.8,
+"Sierra": -6.2,
+"Bastion": -6.9,
+"Moira": 10.4,
+"Jetpack Cat": 4.4,
+"Brigitte": 2.0,
+"Illari": 1.7,
+"Lúcio": -0.1,
+"Sombra": -0.6,
+"Juno": -0.9,
+"Wuyang": -1.5,
+"Mercy": -2.8,
+"Ana": -3.8,
+"Baptiste": -4.2,
+"Zenyatta": -4.7,
+"Mizuki": -5.7,
+"Doctrine": -6.5,
+"Kiriko": -7.3,
+"Lifeweaver": -8.6
+},
+"Hanzo": {
+"Zarya": 7.4,
+"Doomfist": 6.1,
+"Sigma": 6.1,
+"Wrecking Ball": 5.8,
+"Hazard": 4.0,
+"Winston": 3.4,
+"Junker Queen": 2.7,
+"Domina": 2.0,
+"Orisa": 2.0,
+"D.Mon": 1.9,
+"D.Va": 0.9,
+"Roadhog": 0.6,
+"Mauga": -0.9,
+"Ramattra": -1.7,
+"Reinhardt": -2.5,
+"Genji": 5.8,
+"Vendetta": 4.9,
+"Venture": 4.3,
+"Anran": 3.6,
+"Hudson": 1.5,
+"Freja": 1.2,
+"Pharah": 0.4,
+"Echo": -0.4,
+"Shion": -0.6,
+"Mei": -0.8,
+"Emre": -1.2,
+"Widowmaker": -1.5,
+"Symmetra": -1.6,
+"Sierra": -2.6,
+"Sojourn": -2.7,
+"Torbjörn": -3.0,
+"Soldier: 76": -3.2,
+"Reaper": -3.6,
+"Junkrat": -4.2,
+"Bastion": -4.3,
+"Cassidy": -4.9,
+"Ashe": -5.4,
+"Tracer": -5.6,
+"Mercy": 5.1,
+"Doctrine": 4.5,
+"Lifeweaver": 4.1,
+"Juno": 2.3,
+"Jetpack Cat": 2.3,
+"Ana": 1.6,
+"Wuyang": 1.2,
+"Lúcio": 0.8,
+"Kiriko": 0.7,
+"Baptiste": 0.0,
+"Illari": -0.2,
+"Sombra": -0.2,
+"Brigitte": -0.4,
+"Zenyatta": -2.6,
+"Moira": -3.2,
+"Mizuki": -5.1
+},
+"Hazard": {
+"Mauga": 15.3,
+"Sigma": 8.8,
+"Orisa": 8.6,
+"Reinhardt": 7.4,
+"Ramattra": 7.1,
+"Domina": 7.1,
+"Roadhog": 6.7,
+"Junker Queen": 4.1,
+"D.Va": 4.0,
+"Doomfist": -1.4,
+"Zarya": -2.1,
+"D.Mon": -2.6,
+"Winston": -4.1,
+"Wrecking Ball": -4.3,
+"Hudson": 7.0,
+"Bastion": 5.5,
+"Torbjörn": 5.2,
+"Symmetra": 3.4,
+"Pharah": 1.5,
+"Echo": 1.4,
+"Mei": 0.6,
+"Ashe": 0.3,
+"Freja": -0.2,
+"Emre": -0.5,
+"Sierra": -1.6,
+"Cassidy": -2.3,
+"Sojourn": -2.4,
+"Shion": -2.7,
+"Soldier: 76": -2.8,
+"Reaper": -3.4,
+"Hanzo": -4.0,
+"Junkrat": -4.4,
+"Vendetta": -5.4,
+"Venture": -5.7,
+"Anran": -5.8,
+"Tracer": -6.5,
+"Genji": -8.4,
+"Widowmaker": -8.6,
+"Zenyatta": 7.6,
+"Mizuki": 3.9,
+"Brigitte": 2.0,
+"Baptiste": 1.4,
+"Ana": 1.3,
+"Doctrine": 0.7,
+"Wuyang": 0.5,
+"Illari": -1.1,
+"Moira": -2.0,
+"Sombra": -2.2,
+"Kiriko": -2.8,
+"Juno": -4.4,
+"Jetpack Cat": -6.2,
+"Lúcio": -6.3,
+"Lifeweaver": -7.0,
+"Mercy": -7.8
+},
+"Hudson": {
+"Domina": 4.1,
+"Reinhardt": 4.0,
+"D.Mon": 2.8,
+"Winston": 2.1,
+"Doomfist": 1.8,
+"Sigma": 1.6,
+"Ramattra": 1.4,
+"Junker Queen": 0.9,
+"Orisa": 0.5,
+"D.Va": -2.1,
+"Roadhog": -2.4,
+"Mauga": -3.6,
+"Zarya": -4.0,
+"Hazard": -7.0,
+"Wrecking Ball": -15.0,
+"Shion": 3.7,
+"Symmetra": 3.4,
+"Junkrat": 2.5,
+"Anran": 2.2,
+"Genji": 1.7,
+"Torbjörn": 1.4,
+"Venture": 1.3,
+"Emre": 0.9,
+"Reaper": 0.8,
+"Mei": 0.4,
+"Sojourn": 0.3,
+"Sierra": 0.2,
+"Vendetta": -0.1,
+"Freja": -0.2,
+"Cassidy": -0.2,
+"Ashe": -1.0,
+"Bastion": -1.4,
+"Hanzo": -1.5,
+"Widowmaker": -1.8,
+"Pharah": -2.1,
+"Tracer": -2.7,
+"Soldier: 76": -3.5,
+"Echo": -5.7,
+"Mizuki": 4.6,
+"Brigitte": 4.5,
+"Moira": 3.7,
+"Sombra": 3.6,
+"Wuyang": 3.2,
+"Illari": 3.2,
+"Kiriko": 2.9,
+"Baptiste": 2.2,
+"Zenyatta": 1.6,
+"Lúcio": 1.4,
+"Ana": 0.3,
+"Juno": -1.3,
+"Lifeweaver": -2.3,
+"Mercy": -3.1,
+"Jetpack Cat": -6.0,
+"Doctrine": -9.4
+},
+"Illari": {
+"Winston": 4.3,
+"Doomfist": 1.7,
+"Junker Queen": 1.4,
+"Zarya": 1.2,
+"Hazard": 1.1,
+"Sigma": 1.1,
+"D.Mon": 0.8,
+"Domina": 0.0,
+"D.Va": -0.5,
+"Reinhardt": -1.0,
+"Ramattra": -1.2,
+"Orisa": -2.0,
+"Wrecking Ball": -2.4,
+"Roadhog": -3.3,
+"Mauga": -9.5,
+"Anran": 6.9,
+"Venture": 4.3,
+"Vendetta": 2.3,
+"Widowmaker": 1.5,
+"Ashe": 1.4,
+"Mei": 1.0,
+"Soldier: 76": 0.3,
+"Hanzo": 0.2,
+"Shion": -0.5,
+"Reaper": -0.8,
+"Sojourn": -1.0,
+"Cassidy": -1.4,
+"Emre": -1.5,
+"Sierra": -1.7,
+"Genji": -1.7,
+"Symmetra": -1.8,
+"Tracer": -3.0,
+"Junkrat": -3.1,
+"Freja": -3.1,
+"Hudson": -3.2,
+"Torbjörn": -3.5,
+"Bastion": -3.9,
+"Pharah": -7.5,
+"Echo": -8.4,
+"Moira": 5.0,
+"Lifeweaver": 3.6,
+"Kiriko": 3.3,
+"Wuyang": 2.0,
+"Lúcio": 1.7,
+"Doctrine": 1.3,
+"Brigitte": 1.2,
+"Mizuki": 1.1,
+"Juno": 0.9,
+"Ana": 0.8,
+"Mercy": 0.7,
+"Sombra": 0.5,
+"Jetpack Cat": -1.0,
+"Zenyatta": -3.0,
+"Baptiste": -4.1
+},
+"Jetpack Cat": {
+"Hazard": 6.2,
+"Mauga": 5.2,
+"Winston": 5.1,
+"D.Va": 3.6,
+"Wrecking Ball": 3.5,
+"Orisa": 3.1,
+"Zarya": 1.3,
+"D.Mon": 0.1,
+"Ramattra": -1.0,
+"Roadhog": -1.9,
+"Sigma": -2.2,
+"Domina": -3.1,
+"Junker Queen": -3.1,
+"Doomfist": -4.0,
+"Reinhardt": -8.6,
+"Ashe": 10.4,
+"Cassidy": 9.3,
+"Soldier: 76": 6.7,
+"Hudson": 6.0,
+"Echo": 4.1,
+"Emre": 4.1,
+"Shion": 2.0,
+"Bastion": 1.6,
+"Sierra": 1.4,
+"Sojourn": 1.2,
+"Widowmaker": 0.8,
+"Freja": 0.4,
+"Reaper": -1.4,
+"Torbjörn": -1.4,
+"Symmetra": -2.0,
+"Vendetta": -2.1,
+"Hanzo": -2.3,
+"Anran": -2.5,
+"Tracer": -2.6,
+"Junkrat": -4.3,
+"Genji": -4.4,
+"Mei": -5.4,
+"Venture": -5.6,
+"Pharah": -9.6,
+"Baptiste": 6.5,
+"Moira": 3.4,
+"Illari": 1.0,
+"Juno": 0.2,
+"Sombra": -0.2,
+"Doctrine": -0.3,
+"Ana": -1.7,
+"Brigitte": -2.1,
+"Lúcio": -2.7,
+"Mercy": -3.7,
+"Kiriko": -3.8,
+"Mizuki": -5.4,
+"Lifeweaver": -6.1,
+"Wuyang": -7.0,
+"Zenyatta": -7.1
+},
+"Junker Queen": {
+"Zarya": 2.8,
+"Reinhardt": 2.1,
+"Sigma": 1.8,
+"Mauga": 1.5,
+"Orisa": 1.3,
+"Ramattra": 1.1,
+"Roadhog": 0.2,
+"Domina": -0.4,
+"D.Va": -2.2,
+"D.Mon": -3.5,
+"Hazard": -4.1,
+"Doomfist": -8.1,
+"Wrecking Ball": -9.1,
+"Winston": -10.9,
+"Sierra": 6.9,
+"Mei": 4.9,
+"Junkrat": 4.8,
+"Pharah": 4.6,
+"Symmetra": 4.2,
+"Reaper": 3.9,
+"Vendetta": 2.3,
+"Echo": 2.2,
+"Venture": 1.6,
+"Ashe": 1.6,
+"Sojourn": 1.3,
+"Tracer": 1.2,
+"Freja": 0.0,
+"Torbjörn": -0.1,
+"Shion": -0.6,
+"Anran": -0.6,
+"Hudson": -0.9,
+"Emre": -1.3,
+"Genji": -2.1,
+"Bastion": -2.3,
+"Cassidy": -2.5,
+"Soldier: 76": -2.7,
+"Hanzo": -2.7,
+"Widowmaker": -3.2,
+"Moira": 7.0,
+"Sombra": 6.8,
+"Zenyatta": 4.1,
+"Kiriko": 3.9,
+"Jetpack Cat": 3.1,
+"Wuyang": 2.9,
+"Doctrine": 2.0,
+"Ana": 2.0,
+"Lúcio": 0.8,
+"Brigitte": 0.0,
+"Mizuki": -0.9,
+"Mercy": -1.1,
+"Illari": -1.4,
+"Juno": -2.0,
+"Lifeweaver": -2.2,
+"Baptiste": -3.4
+},
+"Junkrat": {
+"Hazard": 4.4,
+"D.Va": 3.3,
+"Domina": 3.1,
+"Roadhog": 3.0,
+"Sigma": 1.9,
+"Orisa": 1.3,
+"Zarya": 0.9,
+"Doomfist": 0.1,
+"Winston": 0.0,
+"Mauga": -0.5,
+"Wrecking Ball": -1.2,
+"D.Mon": -1.7,
+"Ramattra": -3.3,
+"Junker Queen": -4.8,
+"Reinhardt": -5.7,
+"Pharah": 6.6,
+"Widowmaker": 6.1,
+"Ashe": 6.0,
+"Emre": 4.6,
+"Echo": 4.5,
+"Hanzo": 4.2,
+"Freja": 3.8,
+"Bastion": 3.1,
+"Soldier: 76": 2.0,
+"Cassidy": 1.0,
+"Torbjörn": 0.7,
+"Sierra": 0.6,
+"Sojourn": 0.1,
+"Genji": -1.1,
+"Venture": -1.6,
+"Shion": -2.2,
+"Reaper": -2.3,
+"Hudson": -2.5,
+"Symmetra": -3.2,
+"Mei": -3.2,
+"Anran": -6.3,
+"Vendetta": -8.2,
+"Tracer": -8.6,
+"Lifeweaver": 4.6,
+"Jetpack Cat": 4.3,
+"Juno": 4.0,
+"Doctrine": 3.9,
+"Zenyatta": 3.8,
+"Mercy": 3.6,
+"Ana": 3.2,
+"Illari": 3.1,
+"Baptiste": 1.5,
+"Wuyang": -1.3,
+"Kiriko": -1.4,
+"Lúcio": -1.6,
+"Mizuki": -1.7,
+"Sombra": -1.8,
+"Moira": -4.2,
+"Brigitte": -7.1
+},
+"Juno": {
+"Winston": 7.0,
+"D.Va": 4.7,
+"Hazard": 4.4,
+"Wrecking Ball": 3.4,
+"Junker Queen": 2.0,
+"Zarya": 1.4,
+"Ramattra": 0.4,
+"Orisa": -1.2,
+"Mauga": -2.0,
+"Domina": -2.5,
+"Doomfist": -2.9,
+"D.Mon": -2.9,
+"Sigma": -3.0,
+"Roadhog": -5.9,
+"Reinhardt": -6.3,
+"Soldier: 76": 8.1,
+"Ashe": 7.2,
+"Tracer": 7.0,
+"Widowmaker": 5.7,
+"Anran": 5.7,
+"Cassidy": 4.5,
+"Reaper": 4.5,
+"Shion": 4.2,
+"Vendetta": 2.0,
+"Hudson": 1.3,
+"Emre": 1.2,
+"Genji": 0.9,
+"Bastion": 0.7,
+"Sierra": 0.1,
+"Sojourn": 0.0,
+"Symmetra": 0.0,
+"Venture": -0.9,
+"Hanzo": -2.3,
+"Freja": -3.9,
+"Mei": -4.0,
+"Junkrat": -4.0,
+"Echo": -4.9,
+"Torbjörn": -6.9,
+"Pharah": -11.7,
+"Moira": 4.9,
+"Lúcio": 2.3,
+"Sombra": 0.1,
+"Jetpack Cat": -0.2,
+"Mercy": -0.3,
+"Lifeweaver": -0.5,
+"Illari": -0.9,
+"Kiriko": -0.9,
+"Mizuki": -1.3,
+"Brigitte": -1.4,
+"Ana": -2.7,
+"Doctrine": -4.2,
+"Baptiste": -4.4,
+"Wuyang": -5.0,
+"Zenyatta": -6.1
+},
+"Kiriko": {
+"Winston": 6.6,
+"Wrecking Ball": 6.3,
+"Doomfist": 5.3,
+"Hazard": 2.8,
+"Reinhardt": 1.1,
+"Sigma": 0.7,
+"D.Mon": -0.3,
+"Zarya": -1.9,
+"Ramattra": -2.7,
+"Orisa": -3.0,
+"D.Va": -3.1,
+"Junker Queen": -3.9,
+"Domina": -4.7,
+"Roadhog": -6.0,
+"Mauga": -8.7,
+"Vendetta": 8.8,
+"Genji": 7.3,
+"Venture": 7.0,
+"Anran": 5.8,
+"Shion": 3.6,
+"Pharah": 3.1,
+"Junkrat": 1.4,
+"Soldier: 76": 1.1,
+"Mei": 0.7,
+"Emre": 0.7,
+"Reaper": 0.5,
+"Cassidy": -0.6,
+"Hanzo": -0.7,
+"Sojourn": -0.8,
+"Freja": -1.1,
+"Sierra": -1.2,
+"Bastion": -2.1,
+"Tracer": -2.5,
+"Symmetra": -2.5,
+"Hudson": -2.9,
+"Echo": -3.9,
+"Ashe": -4.1,
+"Torbjörn": -5.6,
+"Widowmaker": -7.2,
+"Lúcio": 3.8,
+"Jetpack Cat": 3.8,
+"Brigitte": 3.4,
+"Moira": 1.9,
+"Wuyang": 1.4,
+"Juno": 0.9,
+"Mercy": 0.8,
+"Lifeweaver": 0.2,
+"Mizuki": -0.7,
+"Ana": -1.0,
+"Illari": -3.3,
+"Doctrine": -4.1,
+"Sombra": -4.2,
+"Zenyatta": -6.6,
+"Baptiste": -8.2
+},
+"Lifeweaver": {
+"Wrecking Ball": 13.7,
+"Winston": 11.8,
+"Doomfist": 11.2,
+"D.Va": 8.8,
+"Hazard": 7.0,
+"D.Mon": 2.5,
+"Orisa": 2.3,
+"Junker Queen": 2.2,
+"Reinhardt": 2.0,
+"Ramattra": -0.8,
+"Roadhog": -1.5,
+"Mauga": -1.7,
+"Zarya": -4.1,
+"Sigma": -6.4,
+"Domina": -6.8,
+"Vendetta": 10.9,
+"Tracer": 9.3,
+"Genji": 8.6,
+"Anran": 6.1,
+"Venture": 4.5,
+"Reaper": 3.2,
+"Hudson": 2.3,
+"Shion": 1.8,
+"Echo": 0.3,
+"Soldier: 76": -0.8,
+"Sierra": -1.0,
+"Pharah": -1.0,
+"Cassidy": -1.7,
+"Mei": -2.9,
+"Freja": -3.1,
+"Sojourn": -3.5,
+"Hanzo": -4.1,
+"Bastion": -4.2,
+"Emre": -4.4,
+"Symmetra": -4.5,
+"Junkrat": -4.6,
+"Ashe": -6.0,
+"Widowmaker": -7.1,
+"Torbjörn": -8.3,
+"Jetpack Cat": 6.1,
+"Lúcio": 5.6,
+"Brigitte": 2.4,
+"Juno": 0.5,
+"Mercy": 0.5,
+"Moira": -0.1,
+"Kiriko": -0.2,
+"Sombra": -0.3,
+"Mizuki": -1.9,
+"Doctrine": -2.1,
+"Wuyang": -3.3,
+"Ana": -3.6,
+"Illari": -3.6,
+"Baptiste": -4.5,
+"Zenyatta": -6.4
+},
+"Lúcio": {
+"Hazard": 6.3,
+"Winston": 4.9,
+"Wrecking Ball": 2.7,
+"Doomfist": 2.7,
+"Ramattra": 2.5,
+"Domina": 1.7,
+"D.Mon": 0.6,
+"Sigma": -0.5,
+"Junker Queen": -0.8,
+"Reinhardt": -0.9,
+"Zarya": -1.5,
+"Orisa": -4.2,
+"Mauga": -4.8,
+"D.Va": -6.7,
+"Roadhog": -8.9,
+"Pharah": 5.7,
+"Vendetta": 4.9,
+"Venture": 3.6,
+"Junkrat": 1.6,
+"Freja": 1.0,
+"Cassidy": 0.9,
+"Echo": 0.7,
+"Ashe": 0.5,
+"Anran": 0.2,
+"Genji": 0.1,
+"Shion": -0.2,
+"Emre": -0.6,
+"Sojourn": -0.7,
+"Hanzo": -0.8,
+"Tracer": -0.9,
+"Soldier: 76": -1.3,
+"Hudson": -1.4,
+"Sierra": -1.5,
+"Mei": -1.7,
+"Bastion": -1.8,
+"Symmetra": -2.0,
+"Torbjörn": -2.0,
+"Reaper": -2.7,
+"Widowmaker": -2.7,
+"Moira": 2.8,
+"Jetpack Cat": 2.7,
+"Brigitte": 1.6,
+"Sombra": -1.5,
+"Illari": -1.7,
+"Juno": -2.3,
+"Mercy": -2.3,
+"Mizuki": -3.3,
+"Kiriko": -3.8,
+"Wuyang": -4.2,
+"Ana": -4.7,
+"Doctrine": -4.9,
+"Lifeweaver": -5.6,
+"Zenyatta": -6.4,
+"Baptiste": -8.4
+},
+"Mauga": {
+"Domina": 3.8,
+"Zarya": 0.6,
+"D.Va": -0.6,
+"Junker Queen": -1.5,
+"Sigma": -1.5,
+"D.Mon": -1.9,
+"Roadhog": -4.6,
+"Ramattra": -5.0,
+"Reinhardt": -7.1,
+"Orisa": -7.4,
+"Hazard": -15.3,
+"Winston": -18.2,
+"Doomfist": -19.7,
+"Wrecking Ball": -24.4,
+"Symmetra": 12.6,
+"Sierra": 8.2,
+"Mei": 7.2,
+"Torbjörn": 6.3,
+"Reaper": 4.9,
+"Shion": 4.7,
+"Anran": 4.2,
+"Sojourn": 4.0,
+"Freja": 3.7,
+"Hudson": 3.6,
+"Echo": 2.5,
+"Emre": 2.0,
+"Ashe": 1.4,
+"Tracer": 0.9,
+"Hanzo": 0.9,
+"Junkrat": 0.5,
+"Vendetta": 0.4,
+"Soldier: 76": -0.4,
+"Pharah": -0.4,
+"Venture": -0.8,
+"Genji": -2.2,
+"Cassidy": -2.3,
+"Bastion": -2.5,
+"Widowmaker": -7.4,
+"Illari": 9.5,
+"Kiriko": 8.7,
+"Zenyatta": 8.5,
+"Mizuki": 7.7,
+"Baptiste": 7.4,
+"Brigitte": 6.4,
+"Lúcio": 4.8,
+"Sombra": 4.5,
+"Moira": 2.9,
+"Juno": 2.0,
+"Lifeweaver": 1.7,
+"Wuyang": 1.6,
+"Mercy": -2.8,
+"Doctrine": -2.8,
+"Ana": -3.6,
+"Jetpack Cat": -5.2
+},
+"Mei": {
+"Reinhardt": 3.3,
+"Doomfist": 0.6,
+"Domina": 0.4,
+"Wrecking Ball": -0.3,
+"D.Mon": -0.5,
+"Hazard": -0.6,
+"Winston": -0.9,
+"Orisa": -1.5,
+"Ramattra": -2.5,
+"Zarya": -3.7,
+"Sigma": -4.6,
+"Junker Queen": -4.9,
+"Roadhog": -5.8,
+"D.Va": -5.9,
+"Mauga": -7.2,
+"Pharah": 5.5,
+"Widowmaker": 3.6,
+"Junkrat": 3.2,
+"Sojourn": 2.9,
+"Tracer": 1.6,
+"Freja": 1.3,
+"Venture": 1.0,
+"Hanzo": 0.8,
+"Torbjörn": 0.6,
+"Emre": 0.2,
+"Ashe": -0.1,
+"Bastion": -0.3,
+"Cassidy": -0.4,
+"Hudson": -0.4,
+"Soldier: 76": -1.1,
+"Sierra": -1.2,
+"Reaper": -1.3,
+"Vendetta": -1.3,
+"Shion": -1.8,
+"Symmetra": -1.9,
+"Echo": -2.2,
+"Genji": -2.5,
+"Anran": -3.5,
+"Jetpack Cat": 5.4,
+"Juno": 4.0,
+"Doctrine": 3.7,
+"Wuyang": 3.5,
+"Lifeweaver": 2.9,
+"Mercy": 2.1,
+"Zenyatta": 2.0,
+"Lúcio": 1.7,
+"Moira": 1.0,
+"Baptiste": 0.7,
+"Brigitte": 0.5,
+"Sombra": 0.4,
+"Ana": -0.3,
+"Kiriko": -0.7,
+"Illari": -1.0,
+"Mizuki": -1.8
+},
+"Mercy": {
+"Wrecking Ball": 14.1,
+"Hazard": 7.8,
+"D.Va": 7.7,
+"Doomfist": 5.5,
+"D.Mon": 4.9,
+"Winston": 4.8,
+"Ramattra": 3.9,
+"Mauga": 2.8,
+"Orisa": 2.5,
+"Reinhardt": 1.8,
+"Junker Queen": 1.1,
+"Roadhog": 0.4,
+"Zarya": 0.0,
+"Sigma": -3.1,
+"Domina": -5.1,
+"Tracer": 6.9,
+"Reaper": 6.6,
+"Vendetta": 6.6,
+"Anran": 3.7,
+"Hudson": 3.1,
+"Shion": 3.1,
+"Venture": 2.9,
+"Genji": 2.8,
+"Soldier: 76": 1.1,
+"Cassidy": 0.5,
+"Sierra": -0.4,
+"Bastion": -1.5,
+"Mei": -2.1,
+"Echo": -2.3,
+"Pharah": -2.3,
+"Ashe": -2.8,
+"Freja": -3.2,
+"Sojourn": -3.4,
+"Symmetra": -3.5,
+"Junkrat": -3.6,
+"Emre": -4.0,
+"Widowmaker": -4.3,
+"Hanzo": -5.1,
+"Torbjörn": -8.5,
+"Jetpack Cat": 3.7,
+"Lúcio": 2.3,
+"Moira": 1.6,
+"Juno": 0.3,
+"Lifeweaver": -0.5,
+"Illari": -0.7,
+"Kiriko": -0.8,
+"Brigitte": -1.0,
+"Sombra": -1.0,
+"Doctrine": -2.5,
+"Mizuki": -2.5,
+"Ana": -4.1,
+"Wuyang": -5.5,
+"Baptiste": -6.0,
+"Zenyatta": -7.2
+},
+"Mizuki": {
+"Junker Queen": 0.9,
+"Zarya": -0.3,
+"Winston": -1.3,
+"Wrecking Ball": -1.8,
+"Sigma": -2.2,
+"D.Mon": -2.2,
+"Reinhardt": -2.9,
+"Ramattra": -3.1,
+"Orisa": -3.2,
+"Doomfist": -3.4,
+"Roadhog": -3.5,
+"D.Va": -3.7,
+"Hazard": -3.9,
+"Domina": -6.3,
+"Mauga": -7.7,
+"Genji": 5.7,
+"Hanzo": 5.1,
+"Pharah": 3.8,
+"Widowmaker": 2.5,
+"Sierra": 1.9,
+"Mei": 1.8,
+"Junkrat": 1.7,
+"Sojourn": 1.3,
+"Anran": 1.1,
+"Freja": 0.9,
+"Cassidy": 0.8,
+"Echo": 0.7,
+"Soldier: 76": 0.6,
+"Emre": 0.4,
+"Venture": 0.4,
+"Ashe": 0.4,
+"Shion": 0.3,
+"Vendetta": 0.0,
+"Reaper": -0.7,
+"Bastion": -1.0,
+"Torbjörn": -2.2,
+"Symmetra": -2.5,
+"Tracer": -4.0,
+"Hudson": -4.6,
+"Jetpack Cat": 5.4,
+"Lúcio": 3.3,
+"Mercy": 2.5,
+"Wuyang": 2.0,
+"Lifeweaver": 1.9,
+"Juno": 1.3,
+"Ana": 1.1,
+"Doctrine": 1.1,
+"Kiriko": 0.7,
+"Moira": 0.5,
+"Zenyatta": -1.1,
+"Illari": -1.1,
+"Brigitte": -1.1,
+"Sombra": -1.1,
+"Baptiste": -2.1
+},
+"Moira": {
+"Wrecking Ball": 8.2,
+"Doomfist": 6.7,
+"Reinhardt": 6.5,
+"Roadhog": 5.4,
+"Winston": 5.2,
+"Hazard": 2.0,
+"Domina": 0.8,
+"Ramattra": 0.1,
+"Orisa": -0.7,
+"Zarya": -2.2,
+"D.Mon": -2.9,
+"Mauga": -2.9,
+"Sigma": -4.6,
+"D.Va": -4.6,
+"Junker Queen": -7.0,
+"Cassidy": 4.8,
+"Reaper": 4.5,
+"Bastion": 4.2,
+"Junkrat": 4.2,
+"Hanzo": 3.2,
+"Soldier: 76": 2.8,
+"Tracer": 2.2,
+"Widowmaker": 2.1,
+"Torbjörn": 1.9,
+"Venture": 1.6,
+"Emre": 0.5,
+"Pharah": 0.2,
+"Sojourn": -0.4,
+"Ashe": -0.7,
+"Mei": -1.0,
+"Shion": -1.1,
+"Vendetta": -2.3,
+"Hudson": -3.7,
+"Freja": -3.9,
+"Echo": -4.0,
+"Symmetra": -4.4,
+"Sierra": -6.7,
+"Anran": -8.2,
+"Genji": -10.4,
+"Lifeweaver": 0.1,
+"Brigitte": 0.0,
+"Mizuki": -0.5,
+"Mercy": -1.6,
+"Zenyatta": -1.7,
+"Kiriko": -1.9,
+"Lúcio": -2.8,
+"Sombra": -2.9,
+"Baptiste": -3.3,
+"Jetpack Cat": -3.4,
+"Wuyang": -3.5,
+"Ana": -3.8,
+"Doctrine": -4.1,
+"Juno": -4.9,
+"Illari": -5.0
+},
+"Orisa": {
+"Mauga": 7.4,
+"Roadhog": 2.7,
+"Sigma": 2.2,
+"Zarya": 1.2,
+"D.Va": 1.1,
+"Ramattra": 0.5,
+"Wrecking Ball": -0.1,
+"Reinhardt": -0.4,
+"Domina": -0.9,
+"Junker Queen": -1.3,
+"D.Mon": -5.3,
+"Winston": -6.3,
+"Hazard": -8.6,
+"Doomfist": -9.2,
+"Symmetra": 8.7,
+"Torbjörn": 5.3,
+"Bastion": 4.5,
+"Pharah": 3.1,
+"Echo": 2.1,
+"Mei": 1.5,
+"Sierra": 0.9,
+"Genji": 0.6,
+"Sojourn": -0.1,
+"Anran": -0.2,
+"Reaper": -0.3,
+"Ashe": -0.5,
+"Hudson": -0.5,
+"Shion": -0.6,
+"Emre": -1.0,
+"Soldier: 76": -1.2,
+"Freja": -1.2,
+"Junkrat": -1.3,
+"Tracer": -1.7,
+"Hanzo": -2.0,
+"Cassidy": -3.1,
+"Venture": -3.7,
+"Vendetta": -4.1,
+"Widowmaker": -7.3,
+"Brigitte": 4.3,
+"Lúcio": 4.2,
+"Doctrine": 4.0,
+"Zenyatta": 3.9,
+"Mizuki": 3.2,
+"Kiriko": 3.0,
+"Baptiste": 2.7,
+"Illari": 2.0,
+"Wuyang": 1.3,
+"Juno": 1.2,
+"Moira": 0.7,
+"Sombra": 0.6,
+"Ana": 0.5,
+"Lifeweaver": -2.3,
+"Mercy": -2.5,
+"Jetpack Cat": -3.1
+},
+"Pharah": {
+"Wrecking Ball": 5.8,
+"D.Va": 4.6,
+"Domina": 3.0,
+"Zarya": 0.6,
+"Mauga": 0.4,
+"Winston": 0.0,
+"Sigma": -1.2,
+"Hazard": -1.5,
+"Orisa": -3.1,
+"Junker Queen": -4.6,
+"Roadhog": -6.2,
+"Ramattra": -6.6,
+"D.Mon": -7.2,
+"Doomfist": -9.1,
+"Reinhardt": -12.5,
+"Ashe": 10.9,
+"Echo": 10.1,
+"Cassidy": 8.8,
+"Emre": 8.6,
+"Soldier: 76": 8.2,
+"Widowmaker": 6.8,
+"Freja": 6.5,
+"Bastion": 6.2,
+"Shion": 4.8,
+"Genji": 2.9,
+"Reaper": 2.6,
+"Hudson": 2.1,
+"Sierra": 1.6,
+"Tracer": 1.2,
+"Sojourn": 1.0,
+"Hanzo": -0.4,
+"Torbjörn": -0.7,
+"Symmetra": -2.2,
+"Anran": -5.3,
+"Mei": -5.5,
+"Junkrat": -6.6,
+"Venture": -7.7,
+"Vendetta": -9.3,
+"Juno": 11.7,
+"Jetpack Cat": 9.6,
+"Illari": 7.5,
+"Doctrine": 4.8,
+"Ana": 3.8,
+"Mercy": 2.3,
+"Baptiste": 1.3,
+"Lifeweaver": 1.0,
+"Moira": -0.2,
+"Zenyatta": -0.8,
+"Sombra": -1.0,
+"Kiriko": -3.1,
+"Wuyang": -3.4,
+"Mizuki": -3.8,
+"Lúcio": -5.7,
+"Brigitte": -10.9
+},
+"Ramattra": {
+"Mauga": 5.0,
+"Roadhog": 4.1,
+"Orisa": -0.5,
+"Junker Queen": -1.1,
+"Zarya": -2.6,
+"Domina": -3.2,
+"Sigma": -3.5,
+"Wrecking Ball": -4.6,
+"Reinhardt": -4.7,
+"Doomfist": -5.5,
+"D.Va": -6.2,
+"Hazard": -7.1,
+"D.Mon": -9.1,
+"Winston": -9.5,
+"Pharah": 6.6,
+"Ashe": 6.5,
+"Symmetra": 4.9,
+"Torbjörn": 4.9,
+"Echo": 4.6,
+"Bastion": 4.2,
+"Junkrat": 3.3,
+"Sojourn": 3.1,
+"Freja": 2.6,
+"Sierra": 2.5,
+"Mei": 2.5,
+"Hanzo": 1.7,
+"Emre": 1.6,
+"Cassidy": 1.0,
+"Reaper": 0.9,
+"Shion": -0.1,
+"Soldier: 76": -0.3,
+"Anran": -0.9,
+"Widowmaker": -1.1,
+"Hudson": -1.4,
+"Genji": -1.8,
+"Tracer": -2.6,
+"Venture": -3.8,
+"Vendetta": -3.8,
+"Zenyatta": 10.6,
+"Doctrine": 9.9,
+"Ana": 6.1,
+"Baptiste": 5.4,
+"Wuyang": 4.0,
+"Mizuki": 3.1,
+"Kiriko": 2.7,
+"Sombra": 2.0,
+"Illari": 1.2,
+"Jetpack Cat": 1.0,
+"Lifeweaver": 0.8,
+"Moira": -0.1,
+"Juno": -0.4,
+"Lúcio": -2.5,
+"Mercy": -3.9,
+"Brigitte": -8.9
+},
+"Reaper": {
+"Hazard": 3.4,
+"Sigma": 1.2,
+"Roadhog": 0.9,
+"Reinhardt": 0.7,
+"Zarya": 0.4,
+"Orisa": 0.3,
+"D.Va": -0.2,
+"Ramattra": -0.9,
+"Doomfist": -1.2,
+"D.Mon": -3.4,
+"Domina": -3.6,
+"Junker Queen": -3.9,
+"Mauga": -4.9,
+"Wrecking Ball": -5.1,
+"Winston": -6.3,
+"Sojourn": 6.6,
+"Widowmaker": 5.7,
+"Vendetta": 5.3,
+"Genji": 4.7,
+"Shion": 4.5,
+"Cassidy": 4.0,
+"Hanzo": 3.6,
+"Junkrat": 2.3,
+"Tracer": 2.2,
+"Ashe": 2.0,
+"Mei": 1.3,
+"Torbjörn": 0.8,
+"Sierra": 0.8,
+"Emre": 0.4,
+"Soldier: 76": 0.3,
+"Anran": -0.4,
+"Hudson": -0.8,
+"Venture": -0.9,
+"Freja": -1.2,
+"Symmetra": -1.2,
+"Bastion": -2.2,
+"Pharah": -2.6,
+"Echo": -5.5,
+"Brigitte": 7.7,
+"Lúcio": 2.7,
+"Wuyang": 1.4,
+"Jetpack Cat": 1.4,
+"Ana": 0.9,
+"Illari": 0.8,
+"Zenyatta": 0.7,
+"Mizuki": 0.7,
+"Sombra": -0.2,
+"Kiriko": -0.5,
+"Doctrine": -2.6,
+"Lifeweaver": -3.2,
+"Baptiste": -4.4,
+"Juno": -4.5,
+"Moira": -4.5,
+"Mercy": -6.6
+},
+"Reinhardt": {
+"Roadhog": 7.8,
+"Mauga": 7.1,
+"Ramattra": 4.7,
+"Orisa": 0.4,
+"Junker Queen": -2.1,
+"D.Mon": -3.3,
+"Zarya": -4.5,
+"Sigma": -4.9,
+"Winston": -6.1,
+"Wrecking Ball": -6.1,
+"Domina": -6.1,
+"Doomfist": -6.6,
+"D.Va": -7.1,
+"Hazard": -7.4,
+"Pharah": 12.5,
+"Torbjörn": 9.7,
+"Echo": 9.7,
+"Bastion": 6.7,
+"Freja": 6.0,
+"Junkrat": 5.7,
+"Emre": 3.1,
+"Hanzo": 2.5,
+"Symmetra": 2.2,
+"Sojourn": 2.1,
+"Cassidy": 1.2,
+"Ashe": 0.5,
+"Tracer": 0.0,
+"Genji": -0.2,
+"Reaper": -0.7,
+"Sierra": -1.1,
+"Soldier: 76": -1.2,
+"Shion": -2.6,
+"Mei": -3.3,
+"Hudson": -4.0,
+"Vendetta": -5.0,
+"Venture": -5.6,
+"Widowmaker": -5.8,
+"Anran": -6.5,
+"Zenyatta": 9.0,
+"Jetpack Cat": 8.6,
+"Ana": 8.0,
+"Juno": 6.3,
+"Baptiste": 6.1,
+"Doctrine": 4.8,
+"Mizuki": 2.9,
+"Sombra": 2.5,
+"Wuyang": 2.1,
+"Illari": 1.0,
+"Lúcio": 0.9,
+"Kiriko": -1.1,
+"Mercy": -1.8,
+"Lifeweaver": -2.0,
+"Brigitte": -5.4,
+"Moira": -6.5
+},
+"Roadhog": {
+"Mauga": 4.6,
+"D.Va": 2.2,
+"Sigma": 0.2,
+"Junker Queen": -0.2,
+"Domina": -1.4,
+"Zarya": -2.2,
+"Orisa": -2.7,
+"Ramattra": -4.1,
+"Hazard": -6.7,
+"Reinhardt": -7.8,
+"D.Mon": -7.9,
+"Doomfist": -10.1,
+"Wrecking Ball": -10.9,
+"Winston": -19.9,
+"Bastion": 8.9,
+"Symmetra": 8.2,
+"Echo": 8.0,
+"Torbjörn": 7.4,
+"Pharah": 6.2,
+"Mei": 5.8,
+"Sojourn": 4.9,
+"Sierra": 2.8,
+"Hudson": 2.4,
+"Ashe": 2.2,
+"Emre": 0.7,
+"Freja": -0.4,
+"Hanzo": -0.6,
+"Genji": -0.8,
+"Reaper": -0.9,
+"Soldier: 76": -1.0,
+"Vendetta": -1.8,
+"Shion": -2.0,
+"Cassidy": -2.1,
+"Anran": -2.1,
+"Junkrat": -3.0,
+"Tracer": -4.3,
+"Venture": -6.4,
+"Widowmaker": -8.0,
+"Doctrine": 11.9,
+"Baptiste": 10.4,
+"Lúcio": 8.9,
+"Zenyatta": 8.6,
+"Brigitte": 8.4,
+"Ana": 8.3,
+"Kiriko": 6.0,
+"Juno": 5.9,
+"Sombra": 5.8,
+"Wuyang": 3.7,
+"Mizuki": 3.5,
+"Illari": 3.3,
+"Jetpack Cat": 1.9,
+"Lifeweaver": 1.5,
+"Mercy": -0.4,
+"Moira": -5.4
+},
+"Shion": {
+"Sigma": 3.4,
+"Doomfist": 2.8,
+"Hazard": 2.7,
+"Reinhardt": 2.6,
+"D.Mon": 2.3,
+"Winston": 2.1,
+"Zarya": 2.0,
+"Roadhog": 2.0,
+"Domina": 0.7,
+"Junker Queen": 0.6,
+"Wrecking Ball": 0.6,
+"Orisa": 0.6,
+"Ramattra": 0.1,
+"D.Va": -1.2,
+"Mauga": -4.7,
+"Vendetta": 5.1,
+"Anran": 5.1,
+"Venture": 4.4,
+"Widowmaker": 3.8,
+"Junkrat": 2.2,
+"Mei": 1.8,
+"Sierra": 1.6,
+"Genji": 1.1,
+"Soldier: 76": 0.7,
+"Sojourn": 0.7,
+"Hanzo": 0.6,
+"Emre": 0.3,
+"Cassidy": 0.0,
+"Ashe": -0.3,
+"Torbjörn": -1.2,
+"Symmetra": -1.6,
+"Bastion": -1.7,
+"Freja": -2.5,
+"Hudson": -3.7,
+"Echo": -4.4,
+"Tracer": -4.4,
+"Reaper": -4.5,
+"Pharah": -4.8,
+"Brigitte": 2.8,
+"Moira": 1.1,
+"Wuyang": 0.9,
+"Illari": 0.5,
+"Lúcio": 0.2,
+"Mizuki": -0.3,
+"Sombra": -0.4,
+"Zenyatta": -0.9,
+"Ana": -1.5,
+"Doctrine": -1.6,
+"Lifeweaver": -1.8,
+"Jetpack Cat": -2.0,
+"Mercy": -3.1,
+"Kiriko": -3.6,
+"Juno": -4.2,
+"Baptiste": -4.7
+},
+"Sierra": {
+"Winston": 6.2,
+"D.Mon": 3.5,
+"D.Va": 2.9,
+"Hazard": 1.6,
+"Doomfist": 1.4,
+"Reinhardt": 1.1,
+"Sigma": -0.1,
+"Wrecking Ball": -0.8,
+"Orisa": -0.9,
+"Ramattra": -2.5,
+"Roadhog": -2.8,
+"Domina": -4.3,
+"Zarya": -5.3,
+"Junker Queen": -6.9,
+"Mauga": -8.2,
+"Genji": 6.2,
+"Vendetta": 3.5,
+"Anran": 3.4,
+"Widowmaker": 3.2,
+"Hanzo": 2.6,
+"Soldier: 76": 1.7,
+"Venture": 1.7,
+"Ashe": 1.3,
+"Mei": 1.2,
+"Cassidy": 0.5,
+"Freja": 0.5,
+"Sojourn": 0.4,
+"Emre": 0.1,
+"Tracer": 0.1,
+"Hudson": -0.2,
+"Junkrat": -0.6,
+"Reaper": -0.8,
+"Pharah": -1.6,
+"Shion": -1.6,
+"Torbjörn": -2.1,
+"Echo": -2.9,
+"Bastion": -3.4,
+"Symmetra": -3.4,
+"Moira": 6.7,
+"Brigitte": 4.0,
+"Wuyang": 2.9,
+"Illari": 1.7,
+"Lúcio": 1.5,
+"Kiriko": 1.2,
+"Doctrine": 1.1,
+"Lifeweaver": 1.0,
+"Ana": 0.7,
+"Mercy": 0.4,
+"Zenyatta": 0.0,
+"Juno": -0.1,
+"Baptiste": -0.2,
+"Sombra": -0.7,
+"Jetpack Cat": -1.4,
+"Mizuki": -1.9
+},
+"Sigma": {
+"Zarya": 6.1,
+"Reinhardt": 4.9,
+"Ramattra": 3.5,
+"Mauga": 1.5,
+"Roadhog": -0.2,
+"Junker Queen": -1.8,
+"Orisa": -2.2,
+"D.Mon": -2.4,
+"Domina": -3.3,
+"Winston": -3.7,
+"Wrecking Ball": -4.0,
+"D.Va": -4.9,
+"Doomfist": -7.3,
+"Hazard": -8.8,
+"Symmetra": 14.3,
+"Echo": 6.7,
+"Mei": 4.6,
+"Vendetta": 2.6,
+"Anran": 1.9,
+"Pharah": 1.2,
+"Torbjörn": 0.9,
+"Bastion": 0.6,
+"Sierra": 0.1,
+"Ashe": -0.2,
+"Reaper": -1.2,
+"Sojourn": -1.4,
+"Hudson": -1.6,
+"Venture": -1.7,
+"Emre": -1.8,
+"Junkrat": -1.9,
+"Soldier: 76": -2.5,
+"Genji": -2.9,
+"Shion": -3.4,
+"Cassidy": -3.8,
+"Freja": -3.8,
+"Tracer": -5.0,
+"Widowmaker": -5.5,
+"Hanzo": -6.1,
+"Doctrine": 6.7,
+"Lifeweaver": 6.4,
+"Brigitte": 6.2,
+"Moira": 4.6,
+"Zenyatta": 4.0,
+"Sombra": 3.1,
+"Mercy": 3.1,
+"Juno": 3.0,
+"Wuyang": 2.8,
+"Baptiste": 2.7,
+"Ana": 2.6,
+"Mizuki": 2.2,
+"Jetpack Cat": 2.2,
+"Lúcio": 0.5,
+"Kiriko": -0.7,
+"Illari": -1.1
+},
+"Sojourn": {
+"Wrecking Ball": 3.9,
+"Winston": 3.9,
+"Doomfist": 2.5,
+"Hazard": 2.4,
+"D.Va": 2.0,
+"D.Mon": 1.4,
+"Sigma": 1.4,
+"Orisa": 0.1,
+"Zarya": 0.1,
+"Domina": -0.4,
+"Junker Queen": -1.3,
+"Reinhardt": -2.1,
+"Ramattra": -3.1,
+"Mauga": -4.0,
+"Roadhog": -4.9,
+"Genji": 3.5,
+"Hanzo": 2.7,
+"Anran": 2.3,
+"Venture": 2.0,
+"Soldier: 76": 1.8,
+"Vendetta": 1.6,
+"Freja": 1.1,
+"Widowmaker": 0.5,
+"Emre": 0.3,
+"Ashe": 0.2,
+"Junkrat": -0.1,
+"Hudson": -0.3,
+"Sierra": -0.4,
+"Shion": -0.7,
+"Pharah": -1.0,
+"Torbjörn": -2.3,
+"Cassidy": -2.4,
+"Mei": -2.9,
+"Bastion": -2.9,
+"Symmetra": -4.1,
+"Echo": -4.1,
+"Tracer": -4.5,
+"Reaper": -6.6,
+"Lifeweaver": 3.5,
+"Mercy": 3.4,
+"Wuyang": 2.6,
+"Doctrine": 1.9,
+"Illari": 1.0,
+"Kiriko": 0.8,
+"Lúcio": 0.7,
+"Moira": 0.4,
+"Brigitte": 0.1,
+"Juno": 0.0,
+"Ana": -0.4,
+"Baptiste": -0.9,
+"Jetpack Cat": -1.2,
+"Mizuki": -1.3,
+"Zenyatta": -2.7,
+"Sombra": -3.6
+},
+"Soldier: 76": {
+"Doomfist": 5.8,
+"D.Mon": 5.7,
+"Winston": 3.2,
+"Hazard": 2.8,
+"Junker Queen": 2.7,
+"Sigma": 2.5,
+"Wrecking Ball": 2.4,
+"Orisa": 1.2,
+"Reinhardt": 1.2,
+"Roadhog": 1.0,
+"D.Va": 0.8,
+"Mauga": 0.4,
+"Zarya": 0.4,
+"Ramattra": 0.3,
+"Domina": 0.0,
+"Vendetta": 5.1,
+"Genji": 4.6,
+"Anran": 4.3,
+"Widowmaker": 4.1,
+"Hudson": 3.5,
+"Hanzo": 3.2,
+"Venture": 2.0,
+"Mei": 1.1,
+"Reaper": -0.3,
+"Shion": -0.7,
+"Sierra": -1.7,
+"Cassidy": -1.8,
+"Symmetra": -1.8,
+"Sojourn": -1.8,
+"Junkrat": -2.0,
+"Ashe": -2.2,
+"Bastion": -2.7,
+"Tracer": -3.2,
+"Emre": -3.4,
+"Torbjörn": -3.8,
+"Echo": -3.9,
+"Freja": -4.2,
+"Pharah": -8.2,
+"Brigitte": 4.2,
+"Doctrine": 1.3,
+"Lúcio": 1.3,
+"Lifeweaver": 0.8,
+"Wuyang": 0.2,
+"Sombra": 0.1,
+"Baptiste": 0.1,
+"Ana": -0.1,
+"Illari": -0.3,
+"Mizuki": -0.6,
+"Kiriko": -1.1,
+"Mercy": -1.1,
+"Zenyatta": -2.5,
+"Moira": -2.8,
+"Jetpack Cat": -6.7,
+"Juno": -8.1
+},
+"Sombra": {
+"Doomfist": 3.0,
+"D.Mon": 3.0,
+"D.Va": 2.9,
+"Hazard": 2.2,
+"Winston": 2.1,
+"Wrecking Ball": 1.8,
+"Domina": 0.1,
+"Orisa": -0.6,
+"Ramattra": -2.0,
+"Reinhardt": -2.5,
+"Zarya": -2.6,
+"Sigma": -3.1,
+"Mauga": -4.5,
+"Roadhog": -5.8,
+"Junker Queen": -6.8,
+"Tracer": 5.8,
+"Venture": 4.9,
+"Sojourn": 3.6,
+"Vendetta": 2.6,
+"Junkrat": 1.8,
+"Torbjörn": 1.2,
+"Pharah": 1.0,
+"Sierra": 0.7,
+"Genji": 0.6,
+"Shion": 0.4,
+"Hanzo": 0.2,
+"Reaper": 0.2,
+"Freja": 0.0,
+"Soldier: 76": -0.1,
+"Mei": -0.4,
+"Emre": -1.2,
+"Anran": -1.5,
+"Cassidy": -1.7,
+"Symmetra": -1.8,
+"Echo": -2.0,
+"Widowmaker": -2.5,
+"Ashe": -3.1,
+"Hudson": -3.6,
+"Bastion": -4.0,
+"Kiriko": 4.2,
+"Moira": 2.9,
+"Brigitte": 1.7,
+"Lúcio": 1.5,
+"Mizuki": 1.1,
+"Mercy": 1.0,
+"Lifeweaver": 0.3,
+"Jetpack Cat": 0.2,
+"Juno": -0.1,
+"Wuyang": -0.3,
+"Illari": -0.5,
+"Zenyatta": -2.4,
+"Ana": -3.2,
+"Baptiste": -3.4,
+"Doctrine": -3.9
+},
+"Symmetra": {
+"D.Mon": 0.5,
+"Doomfist": -1.2,
+"Reinhardt": -2.2,
+"Hazard": -3.4,
+"D.Va": -3.9,
+"Junker Queen": -4.2,
+"Ramattra": -4.9,
+"Winston": -6.6,
+"Roadhog": -8.2,
+"Orisa": -8.7,
+"Wrecking Ball": -10.1,
+"Domina": -11.2,
+"Mauga": -12.6,
+"Sigma": -14.3,
+"Zarya": -14.7,
+"Widowmaker": 8.0,
+"Ashe": 6.0,
+"Sojourn": 4.1,
+"Sierra": 3.4,
+"Anran": 3.2,
+"Junkrat": 3.2,
+"Vendetta": 3.2,
+"Emre": 3.0,
+"Freja": 2.7,
+"Tracer": 2.6,
+"Venture": 2.3,
+"Pharah": 2.2,
+"Cassidy": 2.1,
+"Mei": 1.9,
+"Soldier: 76": 1.8,
+"Hanzo": 1.6,
+"Shion": 1.6,
+"Reaper": 1.2,
+"Bastion": -0.5,
+"Torbjörn": -0.8,
+"Echo": -2.3,
+"Genji": -3.3,
+"Hudson": -3.4,
+"Wuyang": 6.2,
+"Ana": 5.1,
+"Doctrine": 4.5,
+"Lifeweaver": 4.5,
+"Moira": 4.4,
+"Mercy": 3.5,
+"Mizuki": 2.5,
+"Kiriko": 2.5,
+"Lúcio": 2.0,
+"Jetpack Cat": 2.0,
+"Sombra": 1.8,
+"Illari": 1.8,
+"Baptiste": 1.5,
+"Brigitte": 0.9,
+"Zenyatta": 0.5,
+"Juno": 0.0
+},
+"Torbjörn": {
+"Junker Queen": 0.1,
+"Zarya": -0.3,
+"Domina": -0.5,
+"Sigma": -0.9,
+"D.Va": -1.3,
+"Ramattra": -4.9,
+"Hazard": -5.2,
+"Orisa": -5.3,
+"Wrecking Ball": -5.4,
+"D.Mon": -5.6,
+"Doomfist": -6.0,
+"Mauga": -6.3,
+"Roadhog": -7.4,
+"Reinhardt": -9.7,
+"Winston": -10.0,
+"Ashe": 4.5,
+"Widowmaker": 4.5,
+"Soldier: 76": 3.8,
+"Emre": 3.4,
+"Hanzo": 3.0,
+"Sojourn": 2.3,
+"Freja": 2.1,
+"Sierra": 2.1,
+"Bastion": 1.8,
+"Shion": 1.2,
+"Genji": 1.2,
+"Symmetra": 0.8,
+"Pharah": 0.7,
+"Cassidy": 0.3,
+"Mei": -0.6,
+"Junkrat": -0.7,
+"Reaper": -0.8,
+"Echo": -1.1,
+"Anran": -1.2,
+"Hudson": -1.4,
+"Tracer": -1.5,
+"Venture": -2.3,
+"Vendetta": -4.6,
+"Mercy": 8.5,
+"Lifeweaver": 8.3,
+"Ana": 6.9,
+"Juno": 6.9,
+"Doctrine": 5.9,
+"Wuyang": 5.9,
+"Kiriko": 5.6,
+"Baptiste": 5.2,
+"Zenyatta": 4.3,
+"Illari": 3.5,
+"Mizuki": 2.2,
+"Lúcio": 2.0,
+"Jetpack Cat": 1.4,
+"Sombra": -1.2,
+"Moira": -1.9,
+"Brigitte": -3.6
+},
+"Tracer": {
+"Hazard": 6.5,
+"Sigma": 5.0,
+"Doomfist": 4.6,
+"Roadhog": 4.3,
+"Wrecking Ball": 4.3,
+"Ramattra": 2.6,
+"D.Va": 2.5,
+"Winston": 2.2,
+"D.Mon": 2.1,
+"Orisa": 1.7,
+"Zarya": 0.6,
+"Domina": 0.0,
+"Reinhardt": 0.0,
+"Mauga": -0.9,
+"Junker Queen": -1.2,
+"Cassidy": 8.7,
+"Junkrat": 8.6,
+"Hanzo": 5.6,
+"Sojourn": 4.5,
+"Shion": 4.4,
+"Venture": 4.1,
+"Vendetta": 3.5,
+"Soldier: 76": 3.2,
+"Hudson": 2.7,
+"Genji": 2.1,
+"Torbjörn": 1.5,
+"Emre": 1.2,
+"Widowmaker": 1.2,
+"Sierra": -0.1,
+"Ashe": -0.5,
+"Anran": -0.6,
+"Pharah": -1.2,
+"Freja": -1.4,
+"Mei": -1.6,
+"Reaper": -2.2,
+"Symmetra": -2.6,
+"Echo": -4.5,
+"Bastion": -6.2,
+"Mizuki": 4.0,
+"Illari": 3.0,
+"Jetpack Cat": 2.6,
+"Kiriko": 2.5,
+"Zenyatta": 2.4,
+"Lúcio": 0.9,
+"Brigitte": 0.6,
+"Wuyang": -0.7,
+"Baptiste": -1.5,
+"Moira": -2.2,
+"Ana": -2.8,
+"Sombra": -5.8,
+"Mercy": -6.9,
+"Juno": -7.0,
+"Doctrine": -8.5,
+"Lifeweaver": -9.3
+},
+"Vendetta": {
+"Wrecking Ball": 8.3,
+"Doomfist": 6.5,
+"Winston": 5.5,
+"Hazard": 5.4,
+"Reinhardt": 5.0,
+"Orisa": 4.1,
+"Ramattra": 3.8,
+"Roadhog": 1.8,
+"D.Mon": 1.2,
+"Domina": 0.6,
+"Mauga": -0.4,
+"Junker Queen": -2.3,
+"Sigma": -2.6,
+"Zarya": -4.2,
+"D.Va": -4.7,
+"Pharah": 9.3,
+"Junkrat": 8.2,
+"Torbjörn": 4.6,
+"Echo": 3.9,
+"Freja": 2.1,
+"Venture": 2.0,
+"Cassidy": 1.9,
+"Mei": 1.3,
+"Anran": 1.1,
+"Bastion": 0.7,
+"Hudson": 0.1,
+"Emre": -0.4,
+"Sojourn": -1.6,
+"Ashe": -3.0,
+"Symmetra": -3.2,
+"Genji": -3.2,
+"Tracer": -3.5,
+"Sierra": -3.5,
+"Hanzo": -4.9,
+"Soldier: 76": -5.1,
+"Shion": -5.1,
+"Reaper": -5.3,
+"Widowmaker": -7.8,
+"Zenyatta": 4.8,
+"Moira": 2.3,
+"Jetpack Cat": 2.1,
+"Mizuki": 0.0,
+"Brigitte": -0.6,
+"Wuyang": -0.7,
+"Juno": -2.0,
+"Illari": -2.3,
+"Sombra": -2.6,
+"Ana": -2.6,
+"Baptiste": -4.1,
+"Lúcio": -4.9,
+"Doctrine": -6.4,
+"Mercy": -6.6,
+"Kiriko": -8.8,
+"Lifeweaver": -10.9
+},
+"Venture": {
+"Doomfist": 7.9,
+"Wrecking Ball": 6.8,
+"Roadhog": 6.4,
+"Winston": 6.3,
+"Hazard": 5.7,
+"Reinhardt": 5.6,
+"Ramattra": 3.8,
+"Orisa": 3.7,
+"Domina": 2.9,
+"D.Mon": 2.4,
+"Sigma": 1.7,
+"Mauga": 0.8,
+"Zarya": 0.6,
+"D.Va": -1.6,
+"Junker Queen": -1.6,
+"Pharah": 7.7,
+"Cassidy": 3.6,
+"Echo": 2.9,
+"Torbjörn": 2.3,
+"Bastion": 1.9,
+"Junkrat": 1.6,
+"Freja": 1.0,
+"Reaper": 0.9,
+"Emre": 0.1,
+"Mei": -1.0,
+"Genji": -1.1,
+"Hudson": -1.3,
+"Sierra": -1.7,
+"Vendetta": -2.0,
+"Sojourn": -2.0,
+"Soldier: 76": -2.0,
+"Symmetra": -2.3,
+"Ashe": -3.9,
+"Tracer": -4.1,
+"Hanzo": -4.3,
+"Shion": -4.4,
+"Anran": -6.4,
+"Widowmaker": -6.5,
+"Jetpack Cat": 5.6,
+"Juno": 0.9,
+"Brigitte": 0.3,
+"Mizuki": -0.4,
+"Zenyatta": -1.3,
+"Moira": -1.6,
+"Mercy": -2.9,
+"Baptiste": -3.5,
+"Lúcio": -3.6,
+"Wuyang": -3.6,
+"Ana": -4.1,
+"Illari": -4.3,
+"Doctrine": -4.3,
+"Lifeweaver": -4.5,
+"Sombra": -4.9,
+"Kiriko": -7.0
+},
+"Widowmaker": {
+"Winston": 17.9,
+"Wrecking Ball": 16.9,
+"Doomfist": 13.3,
+"Hazard": 8.6,
+"Zarya": 8.3,
+"Roadhog": 8.0,
+"Mauga": 7.4,
+"Orisa": 7.3,
+"D.Va": 5.9,
+"Reinhardt": 5.8,
+"D.Mon": 5.7,
+"Sigma": 5.5,
+"Domina": 4.1,
+"Junker Queen": 3.2,
+"Ramattra": 1.1,
+"Vendetta": 7.8,
+"Venture": 6.5,
+"Anran": 3.6,
+"Genji": 3.2,
+"Hudson": 1.8,
+"Echo": 1.8,
+"Hanzo": 1.5,
+"Freja": -0.4,
+"Sojourn": -0.5,
+"Tracer": -1.2,
+"Sierra": -3.2,
+"Bastion": -3.3,
+"Mei": -3.6,
+"Shion": -3.8,
+"Soldier: 76": -4.1,
+"Torbjörn": -4.5,
+"Emre": -4.5,
+"Reaper": -5.7,
+"Junkrat": -6.1,
+"Pharah": -6.8,
+"Cassidy": -7.0,
+"Symmetra": -8.0,
+"Ashe": -8.9,
+"Kiriko": 7.2,
+"Lifeweaver": 7.1,
+"Mercy": 4.3,
+"Brigitte": 2.8,
+"Lúcio": 2.7,
+"Sombra": 2.5,
+"Doctrine": 2.1,
+"Ana": 1.0,
+"Baptiste": 0.0,
+"Wuyang": -0.3,
+"Zenyatta": -0.4,
+"Jetpack Cat": -0.8,
+"Illari": -1.5,
+"Moira": -2.1,
+"Mizuki": -2.5,
+"Juno": -5.7
+},
+"Winston": {
+"Roadhog": 19.9,
+"Mauga": 18.2,
+"Junker Queen": 10.9,
+"Ramattra": 9.5,
+"Doomfist": 8.4,
+"Domina": 7.6,
+"Zarya": 6.5,
+"Orisa": 6.3,
+"Wrecking Ball": 6.1,
+"Reinhardt": 6.1,
+"Hazard": 4.1,
+"Sigma": 3.7,
+"D.Va": 3.1,
+"D.Mon": -1.9,
+"Bastion": 12.7,
+"Torbjörn": 10.0,
+"Symmetra": 6.6,
+"Reaper": 6.3,
+"Mei": 0.9,
+"Cassidy": 0.9,
+"Echo": 0.4,
+"Junkrat": 0.0,
+"Pharah": 0.0,
+"Emre": -1.1,
+"Hudson": -2.1,
+"Shion": -2.1,
+"Freja": -2.2,
+"Tracer": -2.2,
+"Soldier: 76": -3.2,
+"Hanzo": -3.4,
+"Sojourn": -3.9,
+"Vendetta": -5.5,
+"Ashe": -6.1,
+"Sierra": -6.2,
+"Venture": -6.3,
+"Anran": -8.9,
+"Genji": -12.5,
+"Widowmaker": -17.9,
+"Zenyatta": 6.0,
+"Mizuki": 1.3,
+"Baptiste": 1.2,
+"Sombra": -2.1,
+"Illari": -4.3,
+"Mercy": -4.8,
+"Lúcio": -4.9,
+"Brigitte": -5.1,
+"Jetpack Cat": -5.1,
+"Moira": -5.2,
+"Wuyang": -5.4,
+"Ana": -5.7,
+"Doctrine": -6.1,
+"Kiriko": -6.6,
+"Juno": -7.0,
+"Lifeweaver": -11.8
+},
+"Wrecking Ball": {
+"Mauga": 24.4,
+"Roadhog": 10.9,
+"Domina": 10.1,
+"D.Mon": 9.5,
+"Junker Queen": 9.1,
+"Zarya": 7.0,
+"D.Va": 7.0,
+"Reinhardt": 6.1,
+"Ramattra": 4.6,
+"Hazard": 4.3,
+"Sigma": 4.0,
+"Doomfist": 1.4,
+"Orisa": 0.1,
+"Winston": -6.1,
+"Hudson": 15.0,
+"Symmetra": 10.1,
+"Bastion": 7.0,
+"Torbjörn": 5.4,
+"Reaper": 5.1,
+"Cassidy": 3.1,
+"Junkrat": 1.2,
+"Sierra": 0.8,
+"Echo": 0.5,
+"Emre": 0.5,
+"Mei": 0.3,
+"Shion": -0.6,
+"Soldier: 76": -2.4,
+"Freja": -3.8,
+"Sojourn": -3.9,
+"Tracer": -4.3,
+"Pharah": -5.8,
+"Hanzo": -5.8,
+"Ashe": -6.1,
+"Venture": -6.8,
+"Vendetta": -8.3,
+"Anran": -9.2,
+"Genji": -14.3,
+"Widowmaker": -16.9,
+"Zenyatta": 4.9,
+"Baptiste": 4.3,
+"Illari": 2.4,
+"Mizuki": 1.8,
+"Ana": 1.7,
+"Brigitte": 0.9,
+"Sombra": -1.8,
+"Doctrine": -2.7,
+"Lúcio": -2.7,
+"Juno": -3.4,
+"Jetpack Cat": -3.5,
+"Kiriko": -6.3,
+"Moira": -8.2,
+"Wuyang": -10.9,
+"Lifeweaver": -13.7,
+"Mercy": -14.1
+},
+"Wuyang": {
+"Wrecking Ball": 10.9,
+"Winston": 5.4,
+"Doomfist": 3.9,
+"D.Va": -0.1,
+"Hazard": -0.5,
+"D.Mon": -0.9,
+"Orisa": -1.3,
+"Mauga": -1.6,
+"Reinhardt": -2.1,
+"Sigma": -2.8,
+"Junker Queen": -2.9,
+"Roadhog": -3.7,
+"Domina": -3.9,
+"Ramattra": -4.0,
+"Zarya": -4.3,
+"Venture": 3.6,
+"Anran": 3.5,
+"Pharah": 3.4,
+"Freja": 1.5,
+"Genji": 1.5,
+"Junkrat": 1.3,
+"Emre": 0.7,
+"Vendetta": 0.7,
+"Tracer": 0.7,
+"Widowmaker": 0.3,
+"Ashe": -0.1,
+"Soldier: 76": -0.2,
+"Shion": -0.9,
+"Hanzo": -1.2,
+"Reaper": -1.4,
+"Bastion": -1.7,
+"Echo": -2.2,
+"Sojourn": -2.6,
+"Sierra": -2.9,
+"Hudson": -3.2,
+"Mei": -3.5,
+"Cassidy": -5.3,
+"Torbjörn": -5.9,
+"Symmetra": -6.2,
+"Jetpack Cat": 7.0,
+"Mercy": 5.5,
+"Juno": 5.0,
+"Lúcio": 4.2,
+"Moira": 3.5,
+"Lifeweaver": 3.3,
+"Baptiste": 0.6,
+"Sombra": 0.3,
+"Kiriko": -1.4,
+"Doctrine": -1.9,
+"Mizuki": -2.0,
+"Illari": -2.0,
+"Brigitte": -3.2,
+"Ana": -4.4,
+"Zenyatta": -6.5
+},
+"Zarya": {
+"Reinhardt": 4.5,
+"Domina": 3.8,
+"Ramattra": 2.6,
+"Roadhog": 2.2,
+"Hazard": 2.1,
+"D.Mon": 1.0,
+"Mauga": -0.6,
+"Orisa": -1.2,
+"D.Va": -1.6,
+"Junker Queen": -2.8,
+"Sigma": -6.1,
+"Winston": -6.5,
+"Wrecking Ball": -7.0,
+"Doomfist": -7.4,
+"Symmetra": 14.7,
+"Sierra": 5.3,
+"Vendetta": 4.2,
+"Hudson": 4.0,
+"Mei": 3.7,
+"Bastion": 2.0,
+"Ashe": 0.4,
+"Torbjörn": 0.3,
+"Sojourn": -0.1,
+"Soldier: 76": -0.4,
+"Reaper": -0.4,
+"Tracer": -0.6,
+"Pharah": -0.6,
+"Venture": -0.6,
+"Junkrat": -0.9,
+"Echo": -1.8,
+"Shion": -2.0,
+"Anran": -2.6,
+"Cassidy": -3.6,
+"Freja": -3.7,
+"Emre": -3.8,
+"Hanzo": -7.4,
+"Genji": -8.0,
+"Widowmaker": -8.3,
+"Baptiste": 9.9,
+"Brigitte": 8.6,
+"Doctrine": 7.7,
+"Wuyang": 4.3,
+"Lifeweaver": 4.1,
+"Sombra": 2.6,
+"Moira": 2.2,
+"Kiriko": 1.9,
+"Ana": 1.7,
+"Lúcio": 1.5,
+"Mizuki": 0.3,
+"Mercy": 0.0,
+"Illari": -1.2,
+"Jetpack Cat": -1.3,
+"Juno": -1.4,
+"Zenyatta": -4.7
+},
+"Zenyatta": {
+"Zarya": 4.7,
+"Doomfist": -3.8,
+"Orisa": -3.9,
+"D.Va": -4.0,
+"Sigma": -4.0,
+"Junker Queen": -4.1,
+"Domina": -4.9,
+"Wrecking Ball": -4.9,
+"Winston": -6.0,
+"D.Mon": -6.5,
+"Hazard": -7.6,
+"Mauga": -8.5,
+"Roadhog": -8.6,
+"Reinhardt": -9.0,
+"Ramattra": -10.6,
+"Genji": 4.7,
+"Emre": 3.9,
+"Freja": 3.5,
+"Sojourn": 2.7,
+"Hanzo": 2.6,
+"Soldier: 76": 2.5,
+"Anran": 1.7,
+"Venture": 1.3,
+"Bastion": 1.0,
+"Shion": 0.9,
+"Pharah": 0.8,
+"Widowmaker": 0.4,
+"Ashe": 0.3,
+"Sierra": 0.0,
+"Symmetra": -0.5,
+"Echo": -0.7,
+"Reaper": -0.7,
+"Cassidy": -1.5,
+"Hudson": -1.6,
+"Mei": -2.0,
+"Tracer": -2.4,
+"Junkrat": -3.8,
+"Torbjörn": -4.3,
+"Vendetta": -4.8,
+"Mercy": 7.2,
+"Jetpack Cat": 7.1,
+"Kiriko": 6.6,
+"Wuyang": 6.5,
+"Lifeweaver": 6.4,
+"Lúcio": 6.4,
+"Juno": 6.1,
+"Illari": 3.0,
+"Ana": 3.0,
+"Sombra": 2.4,
+"Doctrine": 2.3,
+"Brigitte": 2.1,
+"Baptiste": 1.8,
+"Moira": 1.7,
+"Mizuki": 1.1
+}
+},
+"duos": {
+"Ana": [
+[
+"Reinhardt",
+1.3
+],
+[
+"Ramattra",
+0.7
+],
+[
+"Mauga",
+0.5
+],
+[
+"Echo",
+0.8
+],
+[
+"Hudson",
+0.6
+],
+[
+"Sojourn",
+0.6
+],
+[
+"Illari",
+0.6
+],
+[
+"Moira",
+0.6
+],
+[
+"Brigitte",
+0.6
+]
+],
+"Anran": [
+[
+"Mauga",
+1.6
+],
+[
+"D.Va",
+1.1
+],
+[
+"D.Mon",
+0.6
+],
+[
+"Pharah",
+1.4
+],
+[
+"Sojourn",
+0.9
+],
+[
+"Junkrat",
+0.8
+],
+[
+"Sombra",
+1.2
+],
+[
+"Lifeweaver",
+0.6
+],
+[
+"Juno",
+0.4
+]
+],
+"Ashe": [
+[
+"Winston",
+1.2
+],
+[
+"Domina",
+1.0
+],
+[
+"Sigma",
+1.0
+],
+[
+"Venture",
+1.5
+],
+[
+"Genji",
+1.4
+],
+[
+"Hudson",
+1.4
+],
+[
+"Mizuki",
+1.0
+],
+[
+"Baptiste",
+0.8
+],
+[
+"Mercy",
+0.7
+]
+],
+"Baptiste": [
+[
+"Sigma",
+1.2
+],
+[
+"Orisa",
+1.1
+],
+[
+"Reinhardt",
+0.6
+],
+[
+"Torbjörn",
+2.1
+],
+[
+"Bastion",
+1.5
+],
+[
+"Widowmaker",
+1.3
+],
+[
+"Mizuki",
+2.2
+],
+[
+"Zenyatta",
+2.0
+],
+[
+"Wuyang",
+1.2
+]
+],
+"Bastion": [
+[
+"Ramattra",
+0.8
+],
+[
+"Wrecking Ball",
+0.8
+],
+[
+"D.Mon",
+0.7
+],
+[
+"Venture",
+1.2
+],
+[
+"Widowmaker",
+1.1
+],
+[
+"Junkrat",
+0.9
+],
+[
+"Baptiste",
+1.5
+],
+[
+"Jetpack Cat",
+0.9
+],
+[
+"Doctrine",
+0.4
+]
+],
+"Brigitte": [
+[
+"D.Va",
+1.1
+],
+[
+"Hazard",
+0.8
+],
+[
+"Winston",
+0.7
+],
+[
+"Widowmaker",
+1.5
+],
+[
+"Hanzo",
+0.9
+],
+[
+"Cassidy",
+0.7
+],
+[
+"Juno",
+1.8
+],
+[
+"Lúcio",
+0.8
+],
+[
+"Lifeweaver",
+0.6
+]
+],
+"Cassidy": [
+[
+"Zarya",
+0.8
+],
+[
+"Hazard",
+0.6
+],
+[
+"Wrecking Ball",
+0.3
+],
+[
+"Venture",
+1.4
+],
+[
+"Genji",
+0.9
+],
+[
+"Shion",
+0.9
+],
+[
+"Brigitte",
+0.7
+],
+[
+"Baptiste",
+0.6
+],
+[
+"Kiriko",
+0.6
+]
+],
+"D.Mon": [
+[
+"Tracer",
+2.2
+],
+[
+"Venture",
+1.6
+],
+[
+"Pharah",
+0.9
+],
+[
+"Wuyang",
+2.2
+],
+[
+"Lúcio",
+1.1
+],
+[
+"Jetpack Cat",
+1.1
+]
+],
+"Doctrine": [
+[
+"Mauga",
+1.0
+],
+[
+"Winston",
+0.7
+],
+[
+"Orisa",
+0.7
+],
+[
+"Echo",
+1.0
+],
+[
+"Reaper",
+0.6
+],
+[
+"Sierra",
+0.5
+],
+[
+"Zenyatta",
+1.3
+],
+[
+"Wuyang",
+1.0
+],
+[
+"Jetpack Cat",
+1.0
+]
+],
+"Domina": [
+[
+"Symmetra",
+1.5
+],
+[
+"Torbjörn",
+1.5
+],
+[
+"Ashe",
+1.0
+],
+[
+"Illari",
+1.1
+],
+[
+"Mizuki",
+0.7
+],
+[
+"Baptiste",
+0.5
+]
+],
+"Doomfist": [
+[
+"Reaper",
+1.0
+],
+[
+"Freja",
+0.9
+],
+[
+"Venture",
+0.5
+],
+[
+"Sombra",
+1.3
+],
+[
+"Wuyang",
+1.1
+],
+[
+"Brigitte",
+0.6
+]
+],
+"D.Va": [
+[
+"Vendetta",
+1.8
+],
+[
+"Mei",
+1.7
+],
+[
+"Pharah",
+1.2
+],
+[
+"Brigitte",
+1.1
+],
+[
+"Lúcio",
+1.0
+],
+[
+"Illari",
+0.9
+]
+],
+"Echo": [
+[
+"Wrecking Ball",
+1.8
+],
+[
+"Ramattra",
+1.1
+],
+[
+"Mauga",
+1.0
+],
+[
+"Sojourn",
+1.8
+],
+[
+"Torbjörn",
+1.4
+],
+[
+"Shion",
+0.9
+],
+[
+"Doctrine",
+1.0
+],
+[
+"Ana",
+0.8
+],
+[
+"Illari",
+0.8
+]
+],
+"Emre": [
+[
+"Wrecking Ball",
+1.3
+],
+[
+"Orisa",
+0.7
+],
+[
+"Zarya",
+0.7
+],
+[
+"Mei",
+2.1
+],
+[
+"Tracer",
+1.7
+],
+[
+"Genji",
+1.4
+],
+[
+"Illari",
+1.3
+],
+[
+"Zenyatta",
+0.6
+],
+[
+"Mercy",
+0.6
+]
+],
+"Freja": [
+[
+"Doomfist",
+0.9
+],
+[
+"Sigma",
+0.9
+],
+[
+"Hazard",
+0.8
+],
+[
+"Vendetta",
+2.0
+],
+[
+"Reaper",
+1.6
+],
+[
+"Venture",
+1.0
+],
+[
+"Mizuki",
+0.6
+],
+[
+"Moira",
+0.5
+],
+[
+"Mercy",
+0.4
+]
+],
+"Genji": [
+[
+"Junker Queen",
+0.5
+],
+[
+"Doomfist",
+0.5
+],
+[
+"Reinhardt",
+0.2
+],
+[
+"Emre",
+1.4
+],
+[
+"Ashe",
+1.4
+],
+[
+"Soldier: 76",
+1.4
+],
+[
+"Sombra",
+0.7
+],
+[
+"Wuyang",
+0.7
+],
+[
+"Lúcio",
+0.5
+]
+],
+"Hanzo": [
+[
+"Zarya",
+0.8
+],
+[
+"Domina",
+0.7
+],
+[
+"Sigma",
+0.5
+],
+[
+"Hudson",
+1.5
+],
+[
+"Symmetra",
+0.8
+],
+[
+"Genji",
+0.8
+],
+[
+"Brigitte",
+0.9
+],
+[
+"Juno",
+0.6
+],
+[
+"Baptiste",
+0.6
+]
+],
+"Hazard": [
+[
+"Soldier: 76",
+1.6
+],
+[
+"Sojourn",
+1.1
+],
+[
+"Freja",
+0.8
+],
+[
+"Wuyang",
+1.8
+],
+[
+"Sombra",
+1.3
+],
+[
+"Brigitte",
+0.8
+]
+],
+"Hudson": [
+[
+"Reinhardt",
+1.2
+],
+[
+"Junker Queen",
+0.8
+],
+[
+"Winston",
+0.6
+],
+[
+"Junkrat",
+1.5
+],
+[
+"Hanzo",
+1.5
+],
+[
+"Ashe",
+1.4
+],
+[
+"Sombra",
+1.5
+],
+[
+"Baptiste",
+0.8
+],
+[
+"Ana",
+0.6
+]
+],
+"Illari": [
+[
+"Sigma",
+1.6
+],
+[
+"Domina",
+1.1
+],
+[
+"D.Va",
+0.9
+],
+[
+"Emre",
+1.3
+],
+[
+"Shion",
+1.0
+],
+[
+"Venture",
+1.0
+],
+[
+"Zenyatta",
+1.9
+],
+[
+"Ana",
+0.6
+],
+[
+"Mizuki",
+0.6
+]
+],
+"Jetpack Cat": [
+[
+"Winston",
+1.3
+],
+[
+"D.Mon",
+1.1
+],
+[
+"Hazard",
+0.8
+],
+[
+"Torbjörn",
+1.0
+],
+[
+"Bastion",
+0.9
+],
+[
+"Pharah",
+0.7
+],
+[
+"Doctrine",
+1.0
+],
+[
+"Lúcio",
+0.6
+],
+[
+"Brigitte",
+0.5
+]
+],
+"Junker Queen": [
+[
+"Shion",
+1.2
+],
+[
+"Symmetra",
+0.9
+],
+[
+"Hudson",
+0.8
+],
+[
+"Lúcio",
+1.9
+],
+[
+"Mizuki",
+1.7
+],
+[
+"Sombra",
+1.4
+]
+],
+"Junkrat": [
+[
+"D.Va",
+0.6
+],
+[
+"Roadhog",
+0.4
+],
+[
+"Domina",
+0.2
+],
+[
+"Hudson",
+1.5
+],
+[
+"Torbjörn",
+0.9
+],
+[
+"Bastion",
+0.9
+],
+[
+"Jetpack Cat",
+0.3
+],
+[
+"Juno",
+0.2
+],
+[
+"Illari",
+0.2
+]
+],
+"Juno": [
+[
+"Reinhardt",
+0.8
+],
+[
+"Winston",
+0.6
+],
+[
+"D.Mon",
+0.5
+],
+[
+"Venture",
+0.8
+],
+[
+"Hanzo",
+0.6
+],
+[
+"Vendetta",
+0.6
+],
+[
+"Brigitte",
+1.8
+],
+[
+"Zenyatta",
+0.9
+],
+[
+"Sombra",
+0.7
+]
+],
+"Kiriko": [
+[
+"Zarya",
+1.2
+],
+[
+"Roadhog",
+0.9
+],
+[
+"Orisa",
+0.5
+],
+[
+"Symmetra",
+1.2
+],
+[
+"Cassidy",
+0.6
+],
+[
+"Sierra",
+0.5
+],
+[
+"Mizuki",
+1.0
+],
+[
+"Lúcio",
+0.6
+],
+[
+"Wuyang",
+0.5
+]
+],
+"Lifeweaver": [
+[
+"Sigma",
+0.8
+],
+[
+"Junker Queen",
+0.6
+],
+[
+"Zarya",
+0.5
+],
+[
+"Venture",
+0.9
+],
+[
+"Anran",
+0.6
+],
+[
+"Mei",
+0.6
+],
+[
+"Sombra",
+0.8
+],
+[
+"Wuyang",
+0.8
+],
+[
+"Brigitte",
+0.6
+]
+],
+"Lúcio": [
+[
+"Junker Queen",
+1.9
+],
+[
+"Roadhog",
+1.1
+],
+[
+"D.Mon",
+1.1
+],
+[
+"Pharah",
+2.4
+],
+[
+"Symmetra",
+2.3
+],
+[
+"Vendetta",
+1.1
+],
+[
+"Baptiste",
+0.8
+],
+[
+"Brigitte",
+0.8
+],
+[
+"Moira",
+0.8
+]
+],
+"Mauga": [
+[
+"Vendetta",
+1.9
+],
+[
+"Anran",
+1.6
+],
+[
+"Sojourn",
+1.2
+],
+[
+"Mercy",
+1.2
+],
+[
+"Doctrine",
+1.0
+],
+[
+"Ana",
+0.5
+]
+],
+"Mei": [
+[
+"D.Va",
+1.7
+],
+[
+"Mauga",
+1.2
+],
+[
+"Roadhog",
+0.8
+],
+[
+"Emre",
+2.1
+],
+[
+"Widowmaker",
+1.2
+],
+[
+"Shion",
+1.0
+],
+[
+"Illari",
+0.6
+],
+[
+"Lifeweaver",
+0.6
+],
+[
+"Baptiste",
+0.5
+]
+],
+"Mercy": [
+[
+"Mauga",
+1.2
+],
+[
+"Ramattra",
+0.7
+],
+[
+"Junker Queen",
+0.4
+],
+[
+"Pharah",
+1.3
+],
+[
+"Ashe",
+0.7
+],
+[
+"Emre",
+0.6
+],
+[
+"Zenyatta",
+0.7
+],
+[
+"Wuyang",
+0.6
+],
+[
+"Juno",
+0.5
+]
+],
+"Mizuki": [
+[
+"Junker Queen",
+1.7
+],
+[
+"Domina",
+0.7
+],
+[
+"Hazard",
+0.7
+],
+[
+"Ashe",
+1.0
+],
+[
+"Symmetra",
+0.7
+],
+[
+"Freja",
+0.6
+],
+[
+"Baptiste",
+2.2
+],
+[
+"Kiriko",
+1.0
+],
+[
+"Lúcio",
+0.6
+]
+],
+"Moira": [
+[
+"D.Va",
+0.8
+],
+[
+"Wrecking Ball",
+0.7
+],
+[
+"D.Mon",
+0.7
+],
+[
+"Widowmaker",
+0.8
+],
+[
+"Freja",
+0.5
+],
+[
+"Shion",
+0.5
+],
+[
+"Lúcio",
+0.8
+],
+[
+"Doctrine",
+0.8
+],
+[
+"Sombra",
+0.7
+]
+],
+"Orisa": [
+[
+"Emre",
+0.7
+],
+[
+"Bastion",
+0.7
+],
+[
+"Torbjörn",
+0.5
+],
+[
+"Baptiste",
+1.1
+],
+[
+"Doctrine",
+0.7
+],
+[
+"Kiriko",
+0.5
+]
+],
+"Pharah": [
+[
+"D.Va",
+1.2
+],
+[
+"Wrecking Ball",
+1.1
+],
+[
+"D.Mon",
+0.9
+],
+[
+"Anran",
+1.4
+],
+[
+"Hudson",
+1.4
+],
+[
+"Soldier: 76",
+1.3
+],
+[
+"Lúcio",
+2.4
+],
+[
+"Mercy",
+1.3
+],
+[
+"Jetpack Cat",
+0.7
+]
+],
+"Ramattra": [
+[
+"Widowmaker",
+1.2
+],
+[
+"Echo",
+1.1
+],
+[
+"Pharah",
+0.9
+],
+[
+"Mercy",
+0.7
+],
+[
+"Ana",
+0.7
+],
+[
+"Mizuki",
+0.5
+]
+],
+"Reaper": [
+[
+"Wrecking Ball",
+1.6
+],
+[
+"Doomfist",
+1.0
+],
+[
+"Hazard",
+0.7
+],
+[
+"Freja",
+1.6
+],
+[
+"Widowmaker",
+1.4
+],
+[
+"Sojourn",
+1.4
+],
+[
+"Doctrine",
+0.6
+],
+[
+"Lúcio",
+0.4
+],
+[
+"Juno",
+0.4
+]
+],
+"Reinhardt": [
+[
+"Hudson",
+1.2
+],
+[
+"Widowmaker",
+1.0
+],
+[
+"Shion",
+0.9
+],
+[
+"Ana",
+1.3
+],
+[
+"Juno",
+0.8
+],
+[
+"Baptiste",
+0.6
+]
+],
+"Roadhog": [
+[
+"Mei",
+0.8
+],
+[
+"Shion",
+0.8
+],
+[
+"Vendetta",
+0.7
+],
+[
+"Lúcio",
+1.1
+],
+[
+"Kiriko",
+0.9
+],
+[
+"Zenyatta",
+0.8
+]
+],
+"Shion": [
+[
+"Junker Queen",
+1.2
+],
+[
+"Reinhardt",
+0.9
+],
+[
+"Winston",
+0.8
+],
+[
+"Torbjörn",
+1.1
+],
+[
+"Symmetra",
+1.0
+],
+[
+"Freja",
+1.0
+],
+[
+"Baptiste",
+1.1
+],
+[
+"Illari",
+1.0
+],
+[
+"Moira",
+0.5
+]
+],
+"Sierra": [
+[
+"Ramattra",
+0.5
+],
+[
+"Domina",
+0.4
+],
+[
+"Sigma",
+0.4
+],
+[
+"Torbjörn",
+1.3
+],
+[
+"Pharah",
+0.8
+],
+[
+"Junkrat",
+0.8
+],
+[
+"Kiriko",
+0.5
+],
+[
+"Doctrine",
+0.5
+],
+[
+"Mercy",
+0.4
+]
+],
+"Sigma": [
+[
+"Torbjörn",
+1.2
+],
+[
+"Ashe",
+1.0
+],
+[
+"Freja",
+0.9
+],
+[
+"Illari",
+1.6
+],
+[
+"Baptiste",
+1.2
+],
+[
+"Lifeweaver",
+0.8
+]
+],
+"Sojourn": [
+[
+"Mauga",
+1.2
+],
+[
+"Hazard",
+1.1
+],
+[
+"Sigma",
+0.5
+],
+[
+"Echo",
+1.8
+],
+[
+"Reaper",
+1.4
+],
+[
+"Venture",
+1.3
+],
+[
+"Ana",
+0.6
+],
+[
+"Brigitte",
+0.5
+],
+[
+"Kiriko",
+0.4
+]
+],
+"Soldier: 76": [
+[
+"Hazard",
+1.6
+],
+[
+"Domina",
+0.8
+],
+[
+"Winston",
+0.7
+],
+[
+"Tracer",
+2.0
+],
+[
+"Genji",
+1.4
+],
+[
+"Pharah",
+1.3
+],
+[
+"Wuyang",
+0.8
+],
+[
+"Jetpack Cat",
+0.6
+],
+[
+"Sombra",
+0.5
+]
+],
+"Sombra": [
+[
+"Junker Queen",
+1.4
+],
+[
+"Winston",
+1.3
+],
+[
+"Doomfist",
+1.3
+],
+[
+"Hudson",
+1.5
+],
+[
+"Vendetta",
+1.4
+],
+[
+"Anran",
+1.2
+],
+[
+"Lifeweaver",
+0.8
+],
+[
+"Moira",
+0.7
+],
+[
+"Juno",
+0.7
+]
+],
+"Symmetra": [
+[
+"Domina",
+1.5
+],
+[
+"Junker Queen",
+0.9
+],
+[
+"D.Va",
+0.8
+],
+[
+"Torbjörn",
+1.8
+],
+[
+"Emre",
+1.1
+],
+[
+"Shion",
+1.0
+],
+[
+"Lúcio",
+2.3
+],
+[
+"Kiriko",
+1.2
+],
+[
+"Mizuki",
+0.7
+]
+],
+"Torbjörn": [
+[
+"Domina",
+1.5
+],
+[
+"Sigma",
+1.2
+],
+[
+"D.Va",
+1.0
+],
+[
+"Symmetra",
+1.8
+],
+[
+"Echo",
+1.4
+],
+[
+"Widowmaker",
+1.3
+],
+[
+"Baptiste",
+2.1
+],
+[
+"Jetpack Cat",
+1.0
+],
+[
+"Doctrine",
+0.3
+]
+],
+"Tracer": [
+[
+"D.Mon",
+2.2
+],
+[
+"Junker Queen",
+0.5
+],
+[
+"Mauga",
+0.5
+],
+[
+"Soldier: 76",
+2.0
+],
+[
+"Emre",
+1.7
+],
+[
+"Ashe",
+0.9
+],
+[
+"Wuyang",
+1.5
+],
+[
+"Juno",
+0.5
+],
+[
+"Doctrine",
+0.4
+]
+],
+"Vendetta": [
+[
+"Mauga",
+1.9
+],
+[
+"D.Va",
+1.8
+],
+[
+"Zarya",
+1.5
+],
+[
+"Freja",
+2.0
+],
+[
+"Emre",
+1.3
+],
+[
+"Sierra",
+0.8
+],
+[
+"Sombra",
+1.4
+],
+[
+"Lúcio",
+1.1
+],
+[
+"Juno",
+0.6
+]
+],
+"Venture": [
+[
+"D.Mon",
+1.6
+],
+[
+"Zarya",
+1.5
+],
+[
+"Domina",
+0.8
+],
+[
+"Ashe",
+1.5
+],
+[
+"Cassidy",
+1.4
+],
+[
+"Sojourn",
+1.3
+],
+[
+"Sombra",
+1.1
+],
+[
+"Illari",
+1.0
+],
+[
+"Lifeweaver",
+0.9
+]
+],
+"Widowmaker": [
+[
+"Ramattra",
+1.2
+],
+[
+"Reinhardt",
+1.0
+],
+[
+"Junker Queen",
+0.7
+],
+[
+"Reaper",
+1.4
+],
+[
+"Torbjörn",
+1.3
+],
+[
+"Mei",
+1.2
+],
+[
+"Zenyatta",
+1.5
+],
+[
+"Brigitte",
+1.5
+],
+[
+"Baptiste",
+1.3
+]
+],
+"Winston": [
+[
+"Ashe",
+1.2
+],
+[
+"Shion",
+0.8
+],
+[
+"Echo",
+0.8
+],
+[
+"Sombra",
+1.3
+],
+[
+"Jetpack Cat",
+1.3
+],
+[
+"Brigitte",
+0.7
+]
+],
+"Wrecking Ball": [
+[
+"Echo",
+1.8
+],
+[
+"Reaper",
+1.6
+],
+[
+"Emre",
+1.3
+],
+[
+"Sombra",
+1.1
+],
+[
+"Zenyatta",
+0.9
+],
+[
+"Illari",
+0.7
+]
+],
+"Wuyang": [
+[
+"D.Mon",
+2.2
+],
+[
+"Hazard",
+1.8
+],
+[
+"Doomfist",
+1.1
+],
+[
+"Tracer",
+1.5
+],
+[
+"Soldier: 76",
+0.8
+],
+[
+"Venture",
+0.7
+],
+[
+"Baptiste",
+1.2
+],
+[
+"Doctrine",
+1.0
+],
+[
+"Lifeweaver",
+0.8
+]
+],
+"Zarya": [
+[
+"Vendetta",
+1.5
+],
+[
+"Venture",
+1.5
+],
+[
+"Hanzo",
+0.8
+],
+[
+"Kiriko",
+1.2
+],
+[
+"Illari",
+0.6
+],
+[
+"Sombra",
+0.5
+]
+],
+"Zenyatta": [
+[
+"Wrecking Ball",
+0.9
+],
+[
+"Roadhog",
+0.8
+],
+[
+"Orisa",
+0.3
+],
+[
+"Widowmaker",
+1.5
+],
+[
+"Echo",
+0.6
+],
+[
+"Emre",
+0.6
+],
+[
+"Baptiste",
+2.0
+],
+[
+"Illari",
+1.9
+],
+[
+"Doctrine",
+1.3
+]
+]
+}
+}
